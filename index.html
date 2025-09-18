@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Concurrentielle Hôtelière</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-100">
+
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-8 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold">Veille Concurrentielle Hôtelière</h1>
+            <p class="mt-2 text-lg text-blue-100">Déclenchement et Visualisation des Données</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 max-w-7xl">
+        <!-- Panneau de Contrôle et Lancement -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-8">
+            <div class="p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fas fa-rocket mr-3 text-blue-500"></i>Lancer une nouvelle collecte
+                </h2>
+
+                <!-- Zone de chargement de fichier -->
+                <div class="form-group mb-6">
+                    <label for="jsonFileLoader" class="block text-sm font-medium text-gray-700 mb-2">Source des données des concurrents</label>
+                    <label class="flex items-center justify-center w-full px-4 py-3 bg-gray-50 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-upload mr-2 text-gray-500"></i>
+                        <span id="fileName" class="text-gray-700">Sélectionner un fichier (ou utiliser data.json par défaut)</span>
+                        <input type="file" id="jsonFileLoader" accept=".json" class="sr-only">
+                    </label>
+                    <p id="fileStatusMessage" class="status-info mt-3">Tentative de chargement du fichier `data.json`...</p>
+                </div>
+                
+                <fieldset id="searchFieldset" disabled>
+                    <div class="grid md:grid-cols-2 gap-6 mb-4">
+                        <div class="form-group">
+                            <label for="startDate">Date de début</label>
+                            <input type="date" id="startDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="endDate">Date de fin</label>
+                            <input type="date" id="endDate" required>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div class="form-group">
+                            <label for="postalCode">Code Postal</label>
+                            <input type="text" id="postalCode" placeholder="Ex: 75008" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="stars">Catégorie (étoiles)</label>
+                            <select id="stars" required>
+                                <option value="">Sélectionnez...</option>
+                                <option value="1">1 étoile</option>
+                                <option value="2">2 étoiles</option>
+                                <option value="3">3 étoiles</option>
+                                <option value="4">4 étoiles</option>
+                                <option value="5">5 étoiles</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="button" id="searchBtn" class="btn-primary w-full">
+                        <i class="fas fa-search mr-2"></i>1. Afficher les concurrents
+                    </button>
+                    
+                    <div id="searchResultsContainer" class="collapsible-section">
+                        <h3 class="text-lg font-semibold text-gray-700 my-4">Résultats de la recherche</h3>
+                        <div class="hotel-list" id="hotelsList"></div>
+                    </div>
+                    
+                    <div id="selectedHotelsContainer" class="collapsible-section">
+                        <h3 class="text-lg font-semibold text-gray-700 my-4">Concurrents sélectionnés</h3>
+                        <div class="hotel-list" id="selectedHotelsList"></div>
+                        <button id="collectDataBtn" class="btn-primary w-full mt-4">
+                            <i class="fas fa-cogs mr-2"></i>2. Lancer la collecte via n8n
+                        </button>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+
+        <!-- Tableau de Bord des Résultats -->
+        <div id="dashboard" class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="p-6 md:p-8">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+                    <h2 class="text-2xl font-bold text-gray-800 flex items-center">
+                        <i class="fas fa-chart-line mr-3 text-blue-500"></i>Tableau de Bord des Collectes
+                    </h2>
+                    <div class="flex items-center gap-4">
+                        <select id="runSelector" class="w-auto"></select>
+                        <button id="refreshRunsBtn" class="btn-secondary">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                    </div>
+                </div>
+                <p id="dashboardStatus" class="status-info"></p>
+                <div id="dashboardContent" class="hidden">
+                    <div class="chart-container mb-8"><canvas id="priceChart"></canvas></div>
+                    <div id="priceTableContainer"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div id="toastContainer"></div>
+</body>
+</html>

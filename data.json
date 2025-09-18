@@ -1,0 +1,4763 @@
+[
+  {
+    "nom_commercial": "THE FIVE HÔTEL",
+    "adresse": "3 RUE FLATTERS", 
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.thefivehotel.com",
+    "coordonnees": null
+  },
+  {
+    "nom_commercial": "HÔTEL TAMARIS",
+    "adresse": "14 RUE DES MARAICHERS",
+    "code_postal": "75020",
+    "commune": "PARIS", 
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-tamaris.fr",
+    "coordonnees": "48.84859, 2.40792"
+  },
+  {
+    "nom_commercial": "HÔTEL SPLENDIDE ROYAL",
+    "adresse": "18 rue du Cirque",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "5 étoiles", 
+    "site_internet": "www.splendideroyal.fr",
+    "coordonnees": "48.870983, 2.315397"
+  },
+  {
+    "nom_commercial": "L'OUEST HÔTEL",
+    "adresse": "3 rue du Rocher",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "ouest-hotel-paris.com",
+    "coordonnees": "48.875553, 2.323346"
+  },
+  {
+    "nom_commercial": "HOTEL ROYAL SAINT MICHEL",
+    "adresse": "3 boulevard Saint Michel",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelroyalsaintmichel.com",
+    "coordonnees": "48.852835999999996, 2.34408"
+  },
+  {
+    "nom_commercial": "HÔTEL DES BEAUX ARTS",
+    "adresse": "2 rue Toussaint Ferron",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-beaux-arts.fr",
+    "coordonnees": "48.827211, 2.358686"
+  },
+  {
+    "nom_commercial": "PARC HÔTEL PARIS",
+    "adresse": "60 RUE BEAUNIER",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.parc-hotel-paris.com",
+    "coordonnees": "48.824669, 2.326796"
+  },
+  {
+    "nom_commercial": "HÔTEL LE RICHEMONT",
+    "adresse": "17 rue Jean Coly",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.vacanciel.com",
+    "coordonnees": "48.828028, 2.368848"
+  },
+  {
+    "nom_commercial": "AMBIANCE HÔTEL",
+    "adresse": "8 rue André Citroen",
+    "code_postal": "94510",
+    "commune": "LA QUEUE-EN-BRIE",
+    "classement": "1 étoile",
+    "site_internet": "ambiance-hotel.net",
+    "coordonnees": "48.782312, 2.567777"
+  },
+  {
+    "nom_commercial": "HÔTEL VILLA SOREL",
+    "adresse": "20 rue georges sorel",
+    "code_postal": "92100",
+    "commune": "BOULOGNE-BILLANCOURT",
+    "classement": "2 étoiles",
+    "site_internet": "www.villasorel.com",
+    "coordonnees": "48.835424, 2.242998"
+  },
+  {
+    "nom_commercial": "HÔTEL DU NORD ET DE L'EST",
+    "adresse": "49 RUE DE MALTE",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-nord-est.com",
+    "coordonnees": "48.86587, 2.367556"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE PARIS SUD PORTE D'ORLÉANS ARCUEIL",
+    "adresse": "73 avenue Aristide Briand",
+    "code_postal": "94110",
+    "commune": "ARCUEIL",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.com/fr/hotels/campanile-paris-sud-porte-dorleans-arcueil",
+    "coordonnees": "48.805436, 2.3257"
+  },
+  {
+    "nom_commercial": "HOLIDAY INN PARIS OPÉRA GRANDS BOULEVARDS",
+    "adresse": "30 32 boulevard poissonnière",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.holidayinn.com/grands-blvds",
+    "coordonnees": "48.871505, 2.343181"
+  },
+  {
+    "nom_commercial": "HÔTEL AMIRAL",
+    "adresse": "90 rue de l'amiral Roussin",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelamiral.com",
+    "coordonnees": "48.841313, 2.300979"
+  },
+  {
+    "nom_commercial": "HÔTEL MAISON FL",
+    "adresse": "6 rue de la Tour",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.maisonfl.com",
+    "coordonnees": "48.858831, 2.284017"
+  },
+  {
+    "nom_commercial": "HÔTEL MELIA PARIS CHAMPS-ELYSÉES",
+    "adresse": "102 AVENUE VICTOR HUGO",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.melia.com/fr/hotels/france/paris/melia-paris-champs-elysees/index.html",
+    "coordonnees": "48.868761, 2.282873"
+  },
+  {
+    "nom_commercial": "BEST WESTERN EMPIRE ÉLYSÉES",
+    "adresse": "3 rue de Montenotte",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "bestwestern-empire-elysees.com",
+    "coordonnees": "48.877925, 2.295512"
+  },
+  {
+    "nom_commercial": "L’HÔTEL CAMPANILE ÉPINAY-SUR-ORGE",
+    "adresse": "RUE DU GRAND VAUX",
+    "code_postal": "91360",
+    "commune": "ÉPINAY-SUR-ORGE",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile-epinay-sur-orge.fr/fr/index.aspx",
+    "coordonnees": "48.672578, 2.333875"
+  },
+  {
+    "nom_commercial": "HÔTEL PARIS MARRIOTT RIVE GAUCHE HÔTEL & CONFERENCE CENTER",
+    "adresse": "17 BOULEVARD SAINT-JACQUES",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.marriott.fr/hotels/travel/parst-paris-marriott-rive-gauche-hotel-and-conference-center/",
+    "coordonnees": "48.831875, 2.339534"
+  },
+  {
+    "nom_commercial": "HÔTEL LE CARDINAL",
+    "adresse": "3 RUE DU CARDINAL MERCIER",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.lecardinal.fr",
+    "coordonnees": "48.881098, 2.32913"
+  },
+  {
+    "nom_commercial": "ALANE HÔTEL",
+    "adresse": "72 boulevard Magenta",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.alane-paris-hotel.com",
+    "coordonnees": "48.875438, 2.356891"
+  },
+  {
+    "nom_commercial": "HÔTEL MEDIAN",
+    "adresse": "40 avenue de verdun",
+    "code_postal": "92320",
+    "commune": "CHÂTILLON",
+    "classement": "3 étoiles",
+    "site_internet": "www.medianhotels.com",
+    "coordonnees": "48.802342, 2.285767"
+  },
+  {
+    "nom_commercial": "TROCADÉRO LA TOUR BEST WESTERN PREMIER",
+    "adresse": "5 bis rue massenet",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.trocaderolatour.com",
+    "coordonnees": "48.858322, 2.279488"
+  },
+  {
+    "nom_commercial": "HÔTEL FIAT",
+    "adresse": "36 RUE DE DOUAI",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelfiat.com",
+    "coordonnees": "48.882733, 2.332424"
+  },
+  {
+    "nom_commercial": "HÔTEL LES HERBES FOLLES",
+    "adresse": "1 rue de l'église",
+    "code_postal": "77990",
+    "commune": "MAUREGARD",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelherbesfolles.fr",
+    "coordonnees": "49.03339, 2.581922"
+  },
+  {
+    "nom_commercial": "HÔTEL ATN",
+    "adresse": "21 rue d 'Athènes",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.atnhotel.fr",
+    "coordonnees": "48.877908, 2.327891"
+  },
+  {
+    "nom_commercial": "GRAND HÔTEL MODERNE",
+    "adresse": "33 rue des Écoles",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelmodernesaintgermainparis.com",
+    "coordonnees": "48.848691, 2.347828"
+  },
+  {
+    "nom_commercial": "PAVILLON DE MONTMARTRE",
+    "adresse": "5 rue Aristide Bruant",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.paris-hotel-pavillonmontmartre.com",
+    "coordonnees": "48.885386, 2.335147"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE PARIS 15 TOUR EIFFEL",
+    "adresse": "30 RUE SAINT CHARLES",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.campanile-paris-tour-eiffel.fr/fr/index.aspx",
+    "coordonnees": "48.850528, 2.28885"
+  },
+  {
+    "nom_commercial": "HÔTEL AÉRO",
+    "adresse": "44 rue de l'Annonciation",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.parishotelaero.com",
+    "coordonnees": "48.857608, 2.277921"
+  },
+  {
+    "nom_commercial": "HÔTEL DU TROSY",
+    "adresse": "41 RUE PAUL VAILLANT COUTURIER",
+    "code_postal": "92140",
+    "commune": "CLAMART",
+    "classement": "2 étoiles",
+    "site_internet": "WWW HOTELDUTROSY.COM",
+    "coordonnees": "48.802796, 2.262672"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS PIGALLE SACRE COEUR",
+    "adresse": "21 BOULEVARD DE CLICHY",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/gb/hotel-A025-mercure-paris-pigalle-sacre-coeur/index.shtml",
+    "coordonnees": "48.882393, 2.336552"
+  },
+  {
+    "nom_commercial": "COMFORT HOTEL VILLEPINTE SEVRAN",
+    "adresse": "3 rue Alexei Leonov",
+    "code_postal": "93270",
+    "commune": "SEVRAN",
+    "classement": "3 étoiles",
+    "site_internet": "www.choicehotels.fr/en/comfort-hotel-fr416?promo=gglocal",
+    "coordonnees": "48.949816, 2.522911"
+  },
+  {
+    "nom_commercial": "HÔTEL AVIATIC",
+    "adresse": "10 rue brézin",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "www.hotelaviatic.fr",
+    "coordonnees": "48.83112, 2.328445"
+  },
+  {
+    "nom_commercial": "HÔTEL LE LITTRÉ",
+    "adresse": "9 RUE LITTRÉ",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotellittreparis.com",
+    "coordonnees": "48.845431, 2.324086"
+  },
+  {
+    "nom_commercial": "HÔTEL PREMIÈRE CLASSE LA VILLE DU BOIS",
+    "adresse": "ALLéE SAINT-FIACRE",
+    "code_postal": "91620",
+    "commune": "LA VILLE-DU-BOIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.650878, 2.27115"
+  },
+  {
+    "nom_commercial": "NOMAD HÔTEL",
+    "adresse": "34-36 RUE DE PARIS",
+    "code_postal": "77990",
+    "commune": "LE MESNIL-AMELOT",
+    "classement": "3 étoiles",
+    "site_internet": "www.nomad-hotels.com",
+    "coordonnees": "49.020339, 2.588167"
+  },
+  {
+    "nom_commercial": "HÔTEL GISENDRE",
+    "adresse": "6 RUE FROMENTIN",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.882366, 2.3346489999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL MONTANA",
+    "adresse": "164 rue lafayette",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "hotelmontanalafayette.com",
+    "coordonnees": "48.879539, 2.358304"
+  },
+  {
+    "nom_commercial": "HÔTEL ÉLYSÉES 8",
+    "adresse": "16 RUE Cambacérès",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.elysees8.com",
+    "coordonnees": "48.873075, 2.318035"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS PORTE D'ITALIE",
+    "adresse": "13 rue du Val de Marne",
+    "code_postal": "94250",
+    "commune": "GENTILLY",
+    "classement": "3 étoiles",
+    "site_internet": "www.ibishotel.com",
+    "coordonnees": "48.817462, 2.350759"
+  },
+  {
+    "nom_commercial": "L'HÔTEL DU COLLECTIONNEUR",
+    "adresse": "51/57 rue de Courcelles",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotelducollectionneur.com",
+    "coordonnees": "48.877309, 2.306658"
+  },
+  {
+    "nom_commercial": "HÔTEL PREMIÈRE CLASSE LE MESNIL AMELOT",
+    "adresse": "2 RUE DU STADE SAUVANET",
+    "code_postal": "77990",
+    "commune": "LE MESNIL-AMELOT",
+    "classement": "2 étoiles",
+    "site_internet": "premiere-classe-hotel-roissy-le-mesnil-amelot.hotelwebpage.net/",
+    "coordonnees": "49.018896, 2.586009"
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL SACLAY",
+    "adresse": "Rue Charles Thomassin",
+    "code_postal": "91400",
+    "commune": "SACLAY",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0392-novotel-saclay/index.shtml",
+    "coordonnees": "48.731656, 2.171715"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET VERSAILLES COIGNIÈRES",
+    "adresse": "RUE DU GIbET",
+    "code_postal": "78310",
+    "commune": "COIGNIÈRES",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2546-ibis-budget-versailles-coignieres/index.shtml",
+    "coordonnees": "48.754279, 1.9322439999999999"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET SANTENY",
+    "adresse": "RUE DU NOYER DE SAINT GERMAIN ORÉE DU VAL DE MARNE",
+    "code_postal": "94440",
+    "commune": "SANTENY",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2347-ibis-budget-santeny/index.shtml",
+    "coordonnees": "48.719904, 2.565233"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B VILLEPINTE",
+    "adresse": "40 avenue Jean Fourgeaud, Les Mousseaux Sud",
+    "code_postal": "93420",
+    "commune": "VILLEPINTE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.960884, 2.55262"
+  },
+  {
+    "nom_commercial": "HÔTEL LE MATHURIN",
+    "adresse": "43 RUES DES MATHURINS",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.le-mathurin.com",
+    "coordonnees": "48.873288, 2.323937"
+  },
+  {
+    "nom_commercial": "HÔTEL ABBATIAL SAINT-GERMAIN",
+    "adresse": "46 boulevard Saint-Germain",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "hotelabbatial.com",
+    "coordonnees": "48.849732, 2.350613"
+  },
+  {
+    "nom_commercial": "HÔTEL WAGRAM",
+    "adresse": "5 rue Poncelet",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.878714, 2.29603"
+  },
+  {
+    "nom_commercial": "HÔTEL EUROSTARS PANORAMA",
+    "adresse": "9 RUE DES MESSAGERiES",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.eurostarspanorama.com",
+    "coordonnees": "48.876228, 2.350002"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS CDG AIRPORT",
+    "adresse": "roissy pole Est, Boîte Postale 11122",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "3 étoiles",
+    "site_internet": "www.ibis.com/fr/hotel-1404-ibis-paris-cdg-airport/index.shtml",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL DES DUCS D'ANJOU",
+    "adresse": "1 rue Sainte-Opportune",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelducsdanjou.fr",
+    "coordonnees": "48.859823, 2.347111"
+  },
+  {
+    "nom_commercial": "LA VILLA HAUSSMANN",
+    "adresse": "132 BOULEVARD HAUSSMANN",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.lavillahaussmann.fr",
+    "coordonnees": "48.875302, 2.316706"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS SAINT QUENTIN EN YVELINES VELODROME",
+    "adresse": "2 place de la paix celeste",
+    "code_postal": "78180",
+    "commune": "MONTIGNY-LE-BRETONNEUX",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-9462-ibis-saint-quentin-en-yvelines-velodrome-opening-march-2016/index.shtml",
+    "coordonnees": "48.789408, 2.035553"
+  },
+  {
+    "nom_commercial": "HÔTEL BALLADINS COIGNIÈRES",
+    "adresse": "RUE joseph marie JACQUARD",
+    "code_postal": "78310",
+    "commune": "COIGNIÈRES",
+    "classement": "2 étoiles",
+    "site_internet": "balladins.com",
+    "coordonnees": "48.756696, 1.932902"
+  },
+  {
+    "nom_commercial": "BEST WESTERN OPÉRA SAINT LAZARE",
+    "adresse": "9 rue de Constantinople",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.bestwestern.fr/paris.jsp#div_carte_via",
+    "coordonnees": "48.879708, 2.320974"
+  },
+  {
+    "nom_commercial": "HÔTEL MORIS",
+    "adresse": "13 RUE RENé BOULANGER",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.moris-paris-hotel.com",
+    "coordonnees": "48.869191, 2.357492"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS NOGENT SUR MARNE",
+    "adresse": "1 RUE NAZARE",
+    "code_postal": "94130",
+    "commune": "NOGENT-SUR-MARNE",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-3406-ibis-nogent-sur-marne/index.shtml",
+    "coordonnees": "48.833496, 2.492408"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT JACQUES",
+    "adresse": "35 rue des écoles",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.paris-hotel-stjacques.com",
+    "coordonnees": "48.848745, 2.34763"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT-CHARLES",
+    "adresse": "15 rue de groussay",
+    "code_postal": "78120",
+    "commune": "RAMBOUILLET",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelstcharles.fr",
+    "coordonnees": "48.653522, 1.820023"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE ARGENTEUIL",
+    "adresse": "1 rue ARY SCHEFFER",
+    "code_postal": "95100",
+    "commune": "ARGENTEUIL",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.com",
+    "coordonnees": "48.935216, 2.242163"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE PARIS NORD ÉCOUEN LA CROIX VERTE",
+    "adresse": "Route Nationale 16 rue adeline",
+    "code_postal": "95440",
+    "commune": "ÉCOUEN",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile-ecouen.fr/fr/index.aspx",
+    "coordonnees": "49.018667, 2.384057"
+  },
+  {
+    "nom_commercial": "HÔTEL VIVIENNE",
+    "adresse": "40 rue vivienne",
+    "code_postal": "75002",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-vivienne.com",
+    "coordonnees": "48.871081, 2.341374"
+  },
+  {
+    "nom_commercial": "HÔTEL DU MOULIN",
+    "adresse": "3 rue Aristide Bruant",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelmoulin.com",
+    "coordonnees": "48.885324, 2.335092"
+  },
+  {
+    "nom_commercial": "HÔTEL AUGUSTIN",
+    "adresse": "9 rue Roy",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.astotel.com/hotel/hotel-augustin/overview",
+    "coordonnees": "48.875425, 2.318298"
+  },
+  {
+    "nom_commercial": "HÔTEL LA VILLA MAILLOT & SPA",
+    "adresse": "143 avenue de Malakoff",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.lavillamaillot.fr",
+    "coordonnees": "48.875566, 2.283657"
+  },
+  {
+    "nom_commercial": "LE PARC D'EDEN",
+    "adresse": "24 rue de Paris",
+    "code_postal": "77230",
+    "commune": "VILLENEUVE-SOUS-DAMMARTIN",
+    "classement": "3 étoiles",
+    "site_internet": "www.leparcdeden.fr",
+    "coordonnees": "49.035207, 2.641141"
+  },
+  {
+    "nom_commercial": "HOTEL IBIS BUDGET PARIS PORTE DE VANVES",
+    "adresse": "110 RUE JEAN BLEUZEN",
+    "code_postal": "92170",
+    "commune": "VANVES",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2602-ibis-budget-paris-porte-de-vanves/index.shtml",
+    "coordonnees": "48.82434, 2.298734"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET CERGY PIERRELAYE",
+    "adresse": "Route Nationale 14  Zone d'Activité LA PORTE OUEST",
+    "code_postal": "95480",
+    "commune": "PIERRELAYE",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2493-ibis-budget-cergy-pierrelaye/index.shtml",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL B&B MAUREPAS",
+    "adresse": "6 rond-point Laurent Schwartz, ZA Pariwest",
+    "code_postal": "78310",
+    "commune": "MAUREPAS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.760978, 1.921509"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B ORLY RUNGIS AÉROPORT",
+    "adresse": "4 rue Mondétour",
+    "code_postal": "94150",
+    "commune": "RUNGIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.756636, 2.347338"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B SACLAY",
+    "adresse": "Plateau du Moulon, Route Nationale 118",
+    "code_postal": "91190",
+    "commune": "GIF-SUR-YVETTE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.711505, 2.166139"
+  },
+  {
+    "nom_commercial": "LE RELAIS DE VOISINS",
+    "adresse": "avenue du grand pré",
+    "code_postal": "78960",
+    "commune": "VOISINS-LE-BRETONNEUX",
+    "classement": "3 étoiles",
+    "site_internet": "www.lerelaisdevoisins.com",
+    "coordonnees": "48.760317, 2.048313"
+  },
+  {
+    "nom_commercial": "HÔTEL DE L'AVRE",
+    "adresse": "21 rue de l'Avre",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldelavre.com/",
+    "coordonnees": "48.847822, 2.297636"
+  },
+  {
+    "nom_commercial": "HÔTEL LE RELAIS MEDICIS",
+    "adresse": "23 rue Racine",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.relaismedicis.com",
+    "coordonnees": "48.849792, 2.3394019999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL LE MUSSET",
+    "adresse": "10 RUE ALFRED DE MUSSET",
+    "code_postal": "92240",
+    "commune": "MALAKOFF",
+    "classement": "1 étoile",
+    "site_internet": "hotel-musset.fr",
+    "coordonnees": "48.818918, 2.306931"
+  },
+  {
+    "nom_commercial": "HÔTEL 34B",
+    "adresse": "34 rue Bergère",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "astotel.com",
+    "coordonnees": "48.87268, 2.343576"
+  },
+  {
+    "nom_commercial": "HÔTEL GARDEN OPÉRA",
+    "adresse": "65 RUE DU CHâTEAU D'EAU",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.gardenopera.com",
+    "coordonnees": "48.872653, 2.354765"
+  },
+  {
+    "nom_commercial": "COMFORT HÔTEL GENNEVILLIERS",
+    "adresse": "18 BIS BOULEVARD GALLIENI",
+    "code_postal": "92230",
+    "commune": "GENNEVILLIERS",
+    "classement": "3 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.924691, 2.325201"
+  },
+  {
+    "nom_commercial": "HÔTEL LANGLOIS",
+    "adresse": "63 RUE SAINT LAZARE",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-langlois.com",
+    "coordonnees": "48.876813, 2.33364"
+  },
+  {
+    "nom_commercial": "TIMHÔTEL TOUR MONTPARNASSE",
+    "adresse": "11 bis rue de la Gaité",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.timhotel.com/fr/nos-hotels-details/25-timhotel-tour-montparnasse-4.htm",
+    "coordonnees": "48.840239, 2.324142"
+  },
+  {
+    "nom_commercial": "HÔTEL VERNET",
+    "adresse": "25 RUE VERNET",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotelvernet.com",
+    "coordonnees": "48.871974, 2.297929"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS PONT DE SURESNES",
+    "adresse": "6 rue des Bourets",
+    "code_postal": "92150",
+    "commune": "SURESNES",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0716-ibis-paris-pont-de-suresnes/index.shtml",
+    "coordonnees": "48.868089, 2.226707"
+  },
+  {
+    "nom_commercial": "HÔTEL CHABROL OPÉRA",
+    "adresse": "46 rue de Chabrol",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelchabrol.com",
+    "coordonnees": "48.877201, 2.351101"
+  },
+  {
+    "nom_commercial": "COMFORT HÔTEL NATION",
+    "adresse": "12 Rue Léon Frot",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.comfortparisnation.com",
+    "coordonnees": "48.853691, 2.388133"
+  },
+  {
+    "nom_commercial": "BALLADINS VILLEPINTE SEVRAN",
+    "adresse": "5 RUE ALEXEI LEONOV",
+    "code_postal": "93270",
+    "commune": "SEVRAN",
+    "classement": "2 étoiles",
+    "site_internet": "www.balladins.com",
+    "coordonnees": "48.949966, 2.52327"
+  },
+  {
+    "nom_commercial": "HÔTEL DU PALAIS BOURBON",
+    "adresse": "49 rue de Bourgogne",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-palais-bourbon.com",
+    "coordonnees": "48.85651, 2.31724"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS MONTMARTRE",
+    "adresse": "3 rue Caulaincourt",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.mercure.com",
+    "coordonnees": "48.884999, 2.329905"
+  },
+  {
+    "nom_commercial": "HÔTEL DU MONT DORE",
+    "adresse": "19 rue du Mont Dore",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-dumontdore.com",
+    "coordonnees": "48.883712, 2.322734"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN SÈVRES MONTPARNASSE",
+    "adresse": "153 rue de vaugirard",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-sevres-montparnasse.com",
+    "coordonnees": "48.843756, 2.315568"
+  },
+  {
+    "nom_commercial": "HÔTEL EXCELSIOR OPÉRA",
+    "adresse": "5 RUE LA FAYETTE",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.excelsior-opera.com",
+    "coordonnees": "48.873539, 2.334594"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMBRAI",
+    "adresse": "129 bis boulevard Magenta",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-cambrai.com",
+    "coordonnees": "48.880899, 2.35166"
+  },
+  {
+    "nom_commercial": "HÔTEL D'ANGLETERRE",
+    "adresse": "2 bis rue de Fontenay",
+    "code_postal": "78000",
+    "commune": "VERSAILLES",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-angleterre-versailles.fr/",
+    "coordonnees": "48.801321, 2.12338"
+  },
+  {
+    "nom_commercial": "HÔTEL APPIA LA FAYETTE",
+    "adresse": "13 RUE DES DEUX GARES",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelappia.com",
+    "coordonnees": "48.87839, 2.35703"
+  },
+  {
+    "nom_commercial": "HÔTEL DU VIEUX SAULE",
+    "adresse": "6 rue de Picardie",
+    "code_postal": "75003",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelvieuxsaule.com",
+    "coordonnees": "48.863349, 2.362317"
+  },
+  {
+    "nom_commercial": "COMFORT HÔTEL CHAMPIGNY-SUR-MARNE",
+    "adresse": "143 rue Alexandre Fourny",
+    "code_postal": "94500",
+    "commune": "CHAMPIGNY-SUR-MARNE",
+    "classement": "3 étoiles",
+    "site_internet": "www.comfortinn.com/fr/hotel-champignysurmarne-france-FR437",
+    "coordonnees": "48.820461, 2.530145"
+  },
+  {
+    "nom_commercial": "LES PLUMES HÔTEL",
+    "adresse": "10 rue lamartine",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.lesplumeshotel.com",
+    "coordonnees": "48.876604, 2.34329"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B PARIS MALAKOFF PARC DES EXPOSITIONS",
+    "adresse": "2 boulevard Charles de Gaulle",
+    "code_postal": "92240",
+    "commune": "MALAKOFF",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-bb.com/",
+    "coordonnees": "48.824943, 2.301225"
+  },
+  {
+    "nom_commercial": "AUSTIN'S ARTS ET MÉTIERS HÔTEL",
+    "adresse": "6 rue montgolfier",
+    "code_postal": "75003",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.austinsamhotel.com",
+    "coordonnees": "48.865939, 2.357081"
+  },
+  {
+    "nom_commercial": "BEST WESTERN PARIS MEUDON ERMITAGE",
+    "adresse": "Route du Colonel Marcel Moraine",
+    "code_postal": "92360",
+    "commune": "MEUDON-LA-FORÊT",
+    "classement": "4 étoiles",
+    "site_internet": "www.bestwestern.fr/fr/hotel-Meudon-La-Foret,Best-Western-Paris-Meudon-Ermitage,93777",
+    "coordonnees": "48.793336, 2.219492"
+  },
+  {
+    "nom_commercial": "HÔTEL DE LA JATTE",
+    "adresse": "4 boulevard du Parc",
+    "code_postal": "92200",
+    "commune": "NEUILLY-SUR-SEINE",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldelajatte.com",
+    "coordonnees": "48.894004, 2.266326"
+  },
+  {
+    "nom_commercial": "HÔTEL DU ROULE",
+    "adresse": "37 BIS AVENUE DU ROULE",
+    "code_postal": "92200",
+    "commune": "NEUILLY-SUR-SEINE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelduroule.com",
+    "coordonnees": "48.881925, 2.279251"
+  },
+  {
+    "nom_commercial": "HÔTEL HENRIETTE",
+    "adresse": "9 rue des Gobelins",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelhenriette.com",
+    "coordonnees": "48.835797, 2.351282"
+  },
+  {
+    "nom_commercial": "HÔTEL OPÉRA LAFAYETTE",
+    "adresse": "80 rue Lafayette",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteloperalafayette.com",
+    "coordonnees": "48.876332, 2.346075"
+  },
+  {
+    "nom_commercial": "COMFORT INN ROSNY-SOUS-BOIS",
+    "adresse": "1 rue de Lisbonne",
+    "code_postal": "93110",
+    "commune": "ROSNY-SOUS-BOIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-paris-rosny.com",
+    "coordonnees": "48.877896, 2.475582"
+  },
+  {
+    "nom_commercial": "HÔTEL LE FAUBOURG",
+    "adresse": "47 rue du faubourg poissonnière",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.parishotellefaubourg.com",
+    "coordonnees": "48.874221, 2.347841"
+  },
+  {
+    "nom_commercial": "HÔTEL RESTAURANT KYRIAD LE BLANC MESNIL",
+    "adresse": "219 AVENUE DESCARTES",
+    "code_postal": "93150",
+    "commune": "LE BLANC-MESNIL",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.com/fr/hotels/kyriad-le-blanc-mesnil",
+    "coordonnees": "48.95012, 2.465389"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE NOGENT-SUR-MARNE",
+    "adresse": "13 QUAI DU PORT",
+    "code_postal": "94130",
+    "commune": "NOGENT-SUR-MARNE",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile-nogent-sur-marne.fr/fr",
+    "coordonnees": "48.832087, 2.493808"
+  },
+  {
+    "nom_commercial": "HÔTEL DE LA PAIX",
+    "adresse": "225 boulevard Raspail",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.paris-montparnasse-hotel.com",
+    "coordonnees": "48.840092, 2.330583"
+  },
+  {
+    "nom_commercial": "HÔTEL PLAZA ÉTOILE",
+    "adresse": "21 Avenue de Wagram",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-plaza-paris.fr/",
+    "coordonnees": "48.876066, 2.296409"
+  },
+  {
+    "nom_commercial": "KYRIAD DESIGN ENZO ROISSY SAINT-WITZ",
+    "adresse": "Rue Jean Moulin",
+    "code_postal": "95470",
+    "commune": "SAINT-WITZ",
+    "classement": "4 étoiles",
+    "site_internet": "www.kyriad-design-enzo-roissy-saint-witz.fr/fr/index.aspx",
+    "coordonnees": "49.089103, 2.554234"
+  },
+  {
+    "nom_commercial": "HÔTEL GOLF DU DOMAINE DU TREMBLAY",
+    "adresse": "2 place de l'église",
+    "code_postal": "78490",
+    "commune": "LE TREMBLAY-SUR-MAULDRE",
+    "classement": "3 étoiles",
+    "site_internet": "www.domainedutremblay.com",
+    "coordonnees": "48.77806, 1.877003"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS GENNEVILLIERS",
+    "adresse": "32 RUE LOUIS CALMEL",
+    "code_postal": "92230",
+    "commune": "GENNEVILLIERS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1966-ibis-paris-gennevilliers/index.shtml",
+    "coordonnees": "48.925828, 2.29089"
+  },
+  {
+    "nom_commercial": "COMFORT HOTEL BOBIGNY",
+    "adresse": "60-68 AVENUE HENRI BARBUSSE",
+    "code_postal": "93000",
+    "commune": "BOBIGNY",
+    "classement": "3 étoiles",
+    "site_internet": "www.comforthotelbobigny.com",
+    "coordonnees": "48.906141, 2.422939"
+  },
+  {
+    "nom_commercial": "HÔTEL ÉTOILE SAINT HONORÉ",
+    "adresse": "214 RUE DU FAUBOURG SAINT HONORÉ",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-paris-honore.com",
+    "coordonnees": "48.8756, 2.30408"
+  },
+  {
+    "nom_commercial": "HÔTEL D'ALBION",
+    "adresse": "15 rue de Penthievre",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelalbion.net",
+    "coordonnees": "48.872903, 2.316484"
+  },
+  {
+    "nom_commercial": "HÔTELS LES BAINS",
+    "adresse": "7 rue du bourg l'abbé",
+    "code_postal": "75003",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.lesbains-paris.com/",
+    "coordonnees": "48.863922, 2.351998"
+  },
+  {
+    "nom_commercial": "HÔTEL THÉRÈSE",
+    "adresse": "5/7 RUE THéRèSE",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hoteltherese.com",
+    "coordonnees": "48.865852, 2.336115"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS ORLY AEROPORT",
+    "adresse": "ORLY SUD BP 151",
+    "code_postal": "94541",
+    "commune": "ORLY AEROGARE",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1413-ibis-orly-aeroport/index.shtml",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "PREMIÈRE CLASSE MARNE LA VALLEE TORCY",
+    "adresse": "RUE ANNE FRANK",
+    "code_postal": "77200",
+    "commune": "TORCY",
+    "classement": "1 étoile",
+    "site_internet": "www.premiere-classe-marne-la-vallee-torcy.fr/",
+    "coordonnees": "48.834878, 2.660098"
+  },
+  {
+    "nom_commercial": "L'ESCALE HÔTEL",
+    "adresse": "rue de la belle étoile",
+    "code_postal": "77230",
+    "commune": "LONGPERRIER",
+    "classement": "2 étoiles",
+    "site_internet": "www.lescale-hotel.com/",
+    "coordonnees": "49.046073, 2.661618"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE BRIE-COMTE-ROBERT",
+    "adresse": "RUE GUSTAVE EIFFEL",
+    "code_postal": "77170",
+    "commune": "BRIE-COMTE-ROBERT",
+    "classement": "3 étoiles",
+    "site_internet": "campanile.com",
+    "coordonnees": "48.702869, 2.60052"
+  },
+  {
+    "nom_commercial": "HÔTEL HOLIDAY INN PARIS CHARLES DE GAULLE AIRPORT",
+    "adresse": "4 allée des vergers",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "4 étoiles",
+    "site_internet": "www.holidayinn.com/parisairport",
+    "coordonnees": "49.004186, 2.520632"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET SAINT QUENTIN EN YVELINES VELODROME",
+    "adresse": "1 place de la paix celeste",
+    "code_postal": "78180",
+    "commune": "MONTIGNY-LE-BRETONNEUX",
+    "classement": "2 étoiles",
+    "site_internet": "www.ibis.com/fr/hotel-9471-ibis-budget-saint-quentin-en-yvelines-velodrome-open-march-16/index.shtml",
+    "coordonnees": "48.789408, 2.035553"
+  },
+  {
+    "nom_commercial": "THE MODERN HÔTEL MONTMARTRE",
+    "adresse": "3 rue Forest",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.paris-modern-hotel.com/",
+    "coordonnees": "48.884988, 2.329304"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PORTE DE VERSAILLES MAIRIE D'ISSY",
+    "adresse": "15 AVENUE JEAN Jaurès",
+    "code_postal": "92130",
+    "commune": "ISSY-LES-MOULINEAUX",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1402-ibis-paris-porte-de-versailles-mairie-d-issy/index.shtml",
+    "coordonnees": "48.823227, 2.274974"
+  },
+  {
+    "nom_commercial": "ODÉON HÔTEL",
+    "adresse": "3 rue de L’Odéon",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.odeonhotel.fr",
+    "coordonnees": "48.851438, 2.3387890000000002"
+  },
+  {
+    "nom_commercial": "HÔTEL TIVOLI",
+    "adresse": "7 rue Brey",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.tivolietoile.com",
+    "coordonnees": "48.87621, 2.295996"
+  },
+  {
+    "nom_commercial": "HÔTEL ROYAL SAINT GERMAIN",
+    "adresse": "159 RUE DE RENNES",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelroyalsaintgermain.com",
+    "coordonnees": "48.844933, 2.32511"
+  },
+  {
+    "nom_commercial": "HÔTEL GEORGETTE",
+    "adresse": "36 RUE DU GRENIER SAINT-LAZARE",
+    "code_postal": "75003",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelgeorgette.com/",
+    "coordonnees": "48.863245, 2.352683"
+  },
+  {
+    "nom_commercial": "HÔTEL TERMINUS MONTPARNASSE",
+    "adresse": "59 boulevard du Montparnasse",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.844298, 2.323295"
+  },
+  {
+    "nom_commercial": "HÔTEL LA BRÈCHE DU BOIS",
+    "adresse": "7 place Jules Hunebelle",
+    "code_postal": "92140",
+    "commune": "CLAMART",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-brechedubois.com",
+    "coordonnees": "48.799975, 2.260679"
+  },
+  {
+    "nom_commercial": "HÔTEL STARS PARIS ARCUEIL",
+    "adresse": "110 rue Camille Desmoulins",
+    "code_postal": "94110",
+    "commune": "ARCUEIL",
+    "classement": "2 étoiles",
+    "site_internet": "www.starshotels.com/hotel-stars-paris-arcueil",
+    "coordonnees": "48.798632, 2.344138"
+  },
+  {
+    "nom_commercial": "VILLA BELLAGIO PARIS XI",
+    "adresse": "9 RUE MORET",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.villabellagio.fr",
+    "coordonnees": "48.866949, 2.379505"
+  },
+  {
+    "nom_commercial": "HÔTEL DERBY EIFFEL",
+    "adresse": "5 AVENUE DUQUESNE",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelderbyeiffel.com",
+    "coordonnees": "48.853646, 2.307461"
+  },
+  {
+    "nom_commercial": "HÔTEL DE LA PLACE",
+    "adresse": "21 rue Henri Martin",
+    "code_postal": "92240",
+    "commune": "MALAKOFF",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldelaplacemalakoff.com",
+    "coordonnees": "48.8219, 2.301853"
+  },
+  {
+    "nom_commercial": "CRYSTAL HOTEL",
+    "adresse": "16 Ter rue Collange",
+    "code_postal": "92300",
+    "commune": "LEVALLOIS-PERRET",
+    "classement": "3 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.899239, 2.289737"
+  },
+  {
+    "nom_commercial": "HÔTEL AMASTAN PARIS",
+    "adresse": "34 RUE JEAN MERMOZ",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.amastanparis.com",
+    "coordonnees": "48.871712, 2.312273"
+  },
+  {
+    "nom_commercial": "LE ROCROY HÔTEL PARIS",
+    "adresse": "13 RUE DE ROCROY",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.lerocroy.com",
+    "coordonnees": "48.879684, 2.350762"
+  },
+  {
+    "nom_commercial": "HÔTEL L'ANTOINE",
+    "adresse": "10/12 RUE DE CHARONNE",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelantoinebastilleparis.com/",
+    "coordonnees": "48.852454, 2.37434"
+  },
+  {
+    "nom_commercial": "HÔTEL CONCORDE MONTPARNASSE",
+    "adresse": "40 Rue du Commandant René Mouchotte",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-montparnasse.com/",
+    "coordonnees": "48.837728, 2.318574"
+  },
+  {
+    "nom_commercial": "HÔTEL PREMIÈRE CLASSE MEAUX NANTEUIL-LÈS-MEAUX",
+    "adresse": "21 AVENUE DE LA FOULÉE",
+    "code_postal": "77100",
+    "commune": "NANTEUIL-LÈS-MEAUX",
+    "classement": "1 étoile",
+    "site_internet": "www.premiereclasse.com/fr/hotels/premiere-classe-meaux-nanteuil-les-meaux",
+    "coordonnees": "48.93592, 2.880293"
+  },
+  {
+    "nom_commercial": "ACE HÔTEL PARIS ROISSY",
+    "adresse": "6 rue Galilée, ZAC de la Villette aux Aulnes",
+    "code_postal": "77290",
+    "commune": "MITRY-MORY",
+    "classement": "3 étoiles",
+    "site_internet": "www.ace-hotel-mitry.fr",
+    "coordonnees": "48.971208, 2.58416"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS STYLES PARIS CDG AIRPORT",
+    "adresse": "1 bis rue de la Haye",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "3 étoiles",
+    "site_internet": "www.ibis.com/fr/hotel-8231-ibis-styles-paris-cdg-airport-opening-september-2015/index.shtml",
+    "coordonnees": "49.010326, 2.521533"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS ROISSY PARIS NORD 2",
+    "adresse": "335 RUE DE LA BELLE étoile",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-3515-ibis-budget-roissy-cdg-paris-nord-2/index.shtml",
+    "coordonnees": "48.988875, 2.514175"
+  },
+  {
+    "nom_commercial": "HÔTEL EUGÈNE EN VILLE",
+    "adresse": "6 rue buffault",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.eugeneenville.fr",
+    "coordonnees": "48.87503, 2.341624"
+  },
+  {
+    "nom_commercial": "HÔTEL ALBERT 1ER",
+    "adresse": "162 rue Lafayette",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelalbertpremier.com",
+    "coordonnees": "48.87949, 2.358119"
+  },
+  {
+    "nom_commercial": "LE TSUBA HÔTEL",
+    "adresse": "45 rue des Acacias",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.tsubahotel.com",
+    "coordonnees": "48.877722, 2.2931340000000002"
+  },
+  {
+    "nom_commercial": "IBIS STYLES PARIS BUTTES-CHAUMONT",
+    "adresse": "4 RUE PETIT",
+    "code_postal": "75019",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "WWW.ACCORHOTELS.COM/9586",
+    "coordonnees": "48.884584, 2.3793509999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL ROMA SACRÉ-COEUR",
+    "adresse": "101 rue Caulaincourt",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelroma.fr",
+    "coordonnees": "48.889724, 2.338737"
+  },
+  {
+    "nom_commercial": "HÔTEL TRINITÉ HAUSSMANN",
+    "adresse": "41 RUE JEAN BAPTISTE PIGALLE",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "trinitehaussmann.com/fr/",
+    "coordonnees": "48.880022, 2.334394"
+  },
+  {
+    "nom_commercial": "HÔTEL MILLENNIUM ROISSY CDG AIRPORT",
+    "adresse": "2 Allée du Verger",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "4 étoiles",
+    "site_internet": "www.millenniumhotels.fr",
+    "coordonnees": "49.005726, 2.520555"
+  },
+  {
+    "nom_commercial": "SUITE NOVOTEL PARIS PORTE DE MONTREUIL",
+    "adresse": "RUE EUGèNE VARLIN",
+    "code_postal": "93170",
+    "commune": "BAGNOLET",
+    "classement": "4 étoiles",
+    "site_internet": "www.novotel.com",
+    "coordonnees": "48.856277, 2.416524"
+  },
+  {
+    "nom_commercial": "HÔTEL ESPRIT SAINT GERMAIN",
+    "adresse": "22 RUE SAINT SULPICE",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "espritsaintgermain.com",
+    "coordonnees": "48.851455, 2.336507"
+  },
+  {
+    "nom_commercial": "HÔTEL CONFORT",
+    "adresse": "33 boulevard du chevalier bayard",
+    "code_postal": "77100",
+    "commune": "MEAUX",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelconfortmeaux.fr/",
+    "coordonnees": "48.954123, 2.911653"
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL FONTAINEBLEAU URY",
+    "adresse": "Route National 152 CHEMIN DE  MELUN",
+    "code_postal": "77760",
+    "commune": "URY",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0384-novotel-fontainebleau-ury/index.shtml",
+    "coordonnees": "48.345189, 2.605123"
+  },
+  {
+    "nom_commercial": "HÔTEL GRILL DU COUDRAY MONTCEAUX",
+    "adresse": "2 RUE PANHARD",
+    "code_postal": "91830",
+    "commune": "LE COUDRAY-MONTCEAUX",
+    "classement": "2 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.564479, 2.481229"
+  },
+  {
+    "nom_commercial": "AC HÔTEL PARIS LE BOURGET AIRPORT",
+    "adresse": "2 rue de la Haye",
+    "code_postal": "93440",
+    "commune": "DUGNY",
+    "classement": "4 étoiles",
+    "site_internet": "www.marriott.fr/hotels/travel/paral-ac-hotel-paris-le-bourget-airport/",
+    "coordonnees": "48.956513, 2.44417"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B SAINT-WITZ",
+    "adresse": "10 Rue Jean Moulin",
+    "code_postal": "95470",
+    "commune": "SAINT-WITZ",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "49.08844, 2.553571"
+  },
+  {
+    "nom_commercial": "HÔTEL DE SUÈDE",
+    "adresse": "31 rue vaneau",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldesuede.com",
+    "coordonnees": "48.852568, 2.319182"
+  },
+  {
+    "nom_commercial": "HÔTEL RELAIS BOSQUET",
+    "adresse": "19 rue du Champ de Mars",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelrelaisbosquet-paris.com",
+    "coordonnees": "48.856236, 2.305204"
+  },
+  {
+    "nom_commercial": "HÔTEL PULLMAN PARIS LA DÉFENSE",
+    "adresse": "11 avenue de l'Arche",
+    "code_postal": "92400",
+    "commune": "COURBEVOIE",
+    "classement": "5 étoiles",
+    "site_internet": "www.pullmanhotels.com/fr/hotel-3013-pullman-paris-la-defense/index.shtml",
+    "coordonnees": "48.895172, 2.238927"
+  },
+  {
+    "nom_commercial": "HÔTEL CORONA OPÉRA",
+    "adresse": "8 cité bergère",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.paris-hotel-corona-opera.com/",
+    "coordonnees": "48.871784, 2.344609"
+  },
+  {
+    "nom_commercial": "PORTE DE VERSAILLES HÔTEL",
+    "adresse": "11 BOULEVARD VICTOR",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.pvhotel.com",
+    "coordonnees": "48.835141, 2.282514"
+  },
+  {
+    "nom_commercial": "AÉRO HÔTEL",
+    "adresse": "25 avenue Normandie Niemen",
+    "code_postal": "93150",
+    "commune": "LE BLANC-MESNIL",
+    "classement": "2 étoiles",
+    "site_internet": "www.aero-hotel.com/",
+    "coordonnees": "48.94756, 2.4401669999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL VILLA LAFAYETTE PARIS IX",
+    "adresse": "46 rue de trévise",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "hotel-lafayette-paris.com/fr/",
+    "coordonnees": "48.87606, 2.345648"
+  },
+  {
+    "nom_commercial": "HÔTEL JULES CÉSAR",
+    "adresse": "52 avenue Ledru-Rollin",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.julescesar-paris-hotel.com",
+    "coordonnees": "48.84813, 2.372003"
+  },
+  {
+    "nom_commercial": "RELAIS DES HALLES",
+    "adresse": "26 rue pierre lescot",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.lerelaisdeshalles.com",
+    "coordonnees": "48.863213, 2.34891"
+  },
+  {
+    "nom_commercial": "HÔTEL PRINCE ALBERT LOUVRE",
+    "adresse": "5 RUE SainT-HYACINTHE",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelprincealbert.com",
+    "coordonnees": "48.865995, 2.331574"
+  },
+  {
+    "nom_commercial": "HÔTEL OPÉRA MARIGNY",
+    "adresse": "11 rue de l'Arcade",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "hoteloperamarignyparis.com/fr/",
+    "coordonnees": "48.871724, 2.323534"
+  },
+  {
+    "nom_commercial": "HÔTEL KORNER MONTPARNASSE",
+    "adresse": "54 RUE FALGUIèRE",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelkorner.com/montparnasse",
+    "coordonnees": "48.841227, 2.313459"
+  },
+  {
+    "nom_commercial": "HÔTEL CHARING CROSS",
+    "adresse": "39 rue Pasquier",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.charingcrosshotel.com",
+    "coordonnees": "48.874849, 2.323749"
+  },
+  {
+    "nom_commercial": "HÔTEL PERREYVE",
+    "adresse": "63 rue madame",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-perreyve.com",
+    "coordonnees": "48.847132, 2.331639"
+  },
+  {
+    "nom_commercial": "HÔTEL VICTOR HUGO PARIS KLÉBER",
+    "adresse": "19 rue Copernic",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.victorhugohotel.com",
+    "coordonnees": "48.86913, 2.289219"
+  },
+  {
+    "nom_commercial": "HÔTEL ATALA",
+    "adresse": "10 rue châteaubriand",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-atala.com/",
+    "coordonnees": "48.873405, 2.302266"
+  },
+  {
+    "nom_commercial": "HÔTEL TRÉMA",
+    "adresse": "189 rue de la crimée",
+    "code_postal": "75019",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteltrema.fr",
+    "coordonnees": "48.890954, 2.376227"
+  },
+  {
+    "nom_commercial": "HÔTEL LE MÉRIDIEN ÉTOILE",
+    "adresse": "81 boulevard Gouvion Saint Cyr",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.lemeridienetoile.com",
+    "coordonnees": "48.879465, 2.284955"
+  },
+  {
+    "nom_commercial": "HÔTEL WESTMINSTER",
+    "adresse": "13 RUE DE LA PAIX",
+    "code_postal": "75002",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "warwickhotels.com/westminster/",
+    "coordonnees": "48.869325, 2.331098"
+  },
+  {
+    "nom_commercial": "BEST WESTERN FOLKESTONE OPÉRA",
+    "adresse": "9 RUE DE CASTELLANE",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelfolkestoneopera.com",
+    "coordonnees": "48.872246, 2.325044"
+  },
+  {
+    "nom_commercial": "MERCURE TERMINUS NORD",
+    "adresse": "12 boulevard de denain",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.mercure.com/",
+    "coordonnees": "48.879767, 2.354729"
+  },
+  {
+    "nom_commercial": "HÔTEL BORONALI",
+    "adresse": "65 rue de Clignancourt",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-boronali.com",
+    "coordonnees": "48.888669, 2.34796"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT-LOUIS EN L'ISLE",
+    "adresse": "75 rue Saint-Louis en l'Ile",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.saintlouisenlisle.com",
+    "coordonnees": "48.852619, 2.354221"
+  },
+  {
+    "nom_commercial": "HÔTEL DES GRANDS HOMMES",
+    "adresse": "17 place du Panthéon",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldesgrandshommes.com",
+    "coordonnees": "48.845716, 2.345031"
+  },
+  {
+    "nom_commercial": "HÔTEL VICTOR HUGO",
+    "adresse": "166 AVENUE VICTOR HUGO",
+    "code_postal": "92140",
+    "commune": "CLAMART",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-victorhugo.fr",
+    "coordonnees": "48.8092, 2.271891"
+  },
+  {
+    "nom_commercial": "HÔTEL MODERNE",
+    "adresse": "28 BIS AVENUE GAMBETTA",
+    "code_postal": "94210",
+    "commune": "SAINT-MAUR-DES-FOSSÉS",
+    "classement": "1 étoile",
+    "site_internet": "hotel-moderne.fr/hotel-saint-maur-des-fosses.html",
+    "coordonnees": "48.791601, 2.509248"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B PARIS ROMAINVILLE NOISY-LE-SEC",
+    "adresse": "103 rue Paul Vaillant Couturier",
+    "code_postal": "93130",
+    "commune": "NOISY-LE-SEC",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-bb.com/fr/hotels/paris-romainville-noisy-le-sec.htm",
+    "coordonnees": "48.892406, 2.441972"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE PARIS OUEST CHAVILLE",
+    "adresse": "885 AVENUE ROGER SALENGRO",
+    "code_postal": "92370",
+    "commune": "CHAVILLE",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.com/fr/hotels/campanile-paris-ouest-chaville",
+    "coordonnees": "48.813369, 2.192466"
+  },
+  {
+    "nom_commercial": "HÔTEL ABC CHAMPERRET",
+    "adresse": "63 rue Danton",
+    "code_postal": "92300",
+    "commune": "LEVALLOIS-PERRET",
+    "classement": "2 étoiles",
+    "site_internet": "www.abc-champerret-hotel.com",
+    "coordonnees": "48.890645, 2.283347"
+  },
+  {
+    "nom_commercial": "CAMPANILE GENNEVILLIERS BARBANNIERS",
+    "adresse": "1 AVENUE MARCEL PAUL, PARC D’ACTIVITéS BARBANNIERS",
+    "code_postal": "92230",
+    "commune": "GENNEVILLIERS",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.com",
+    "coordonnees": "48.935259, 2.305377"
+  },
+  {
+    "nom_commercial": "HÔTEL CHÂTEAUDUN OPERA",
+    "adresse": "30 rue de Châteaudun",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelchateaudunopera.fr",
+    "coordonnees": "48.876178, 2.336913"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS MONTMARTRE",
+    "adresse": "5 RUE CAULAINCOURT",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0697-ibis-paris-montmartre-18eme/location.shtml",
+    "coordonnees": "48.885122, 2.330046"
+  },
+  {
+    "nom_commercial": "ART HÔTEL BATIGNOLLES",
+    "adresse": "110 rue legendre",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.arthotelbatignolles.com",
+    "coordonnees": "48.888003, 2.32097"
+  },
+  {
+    "nom_commercial": "HÔTELLERIE DU BAS BRÉAU",
+    "adresse": "22 GRANDE RUE",
+    "code_postal": "77630",
+    "commune": "BARBIZON",
+    "classement": "4 étoiles",
+    "site_internet": "www.bas-breau.com",
+    "coordonnees": "48.444048, 2.609209"
+  },
+  {
+    "nom_commercial": "HÔTEL KYRIAD",
+    "adresse": "32 AVENUE DE LA VICTOIRE",
+    "code_postal": "77100",
+    "commune": "MEAUX",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.fr",
+    "coordonnees": "48.955551, 2.908559"
+  },
+  {
+    "nom_commercial": "HÔTEL FONTAINES DU LUXEMBOURG",
+    "adresse": "4 Rue de Vaugirard",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-Luxembourg.com",
+    "coordonnees": "48.849008, 2.340068"
+  },
+  {
+    "nom_commercial": "HÔTEL RENAISSANCE LE PARC TROCADERO",
+    "adresse": "55/57 Avenue Raymond Poincaré",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.renaissanceleparctrocadero.com/",
+    "coordonnees": "48.867291, 2.285769"
+  },
+  {
+    "nom_commercial": "HÔTEL SQUARE",
+    "adresse": "3 RUE DE BOULAINVILLIERS",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotelsquare.com",
+    "coordonnees": "48.851571, 2.277451"
+  },
+  {
+    "nom_commercial": "HÔTEL PARIS LÉCLUSE",
+    "adresse": "17 Rue Lécluse",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.parislecluse.com",
+    "coordonnees": "48.884165, 2.325298"
+  },
+  {
+    "nom_commercial": "HÔTEL BERTHA",
+    "adresse": "1 RUE DARCET",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "www.hotelbertha.com",
+    "coordonnees": "48.883336, 2.325179"
+  },
+  {
+    "nom_commercial": "HÔTEL DE BORDEAUX",
+    "adresse": "100 rue du Faubourg Saint-Denis",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.874669, 2.355709"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS PLACE D'ITALIE",
+    "adresse": "25 boulevard auguste blanqui",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.mercure-paris-place-italie.com",
+    "coordonnees": "48.830244, 2.352958"
+  },
+  {
+    "nom_commercial": "HÔTEL TIMHOTEL PARIS XVII",
+    "adresse": "4 boulevard Berthier",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.timhotel.com",
+    "coordonnees": "48.894162, 2.312446"
+  },
+  {
+    "nom_commercial": "HÔTEL LOUIS II",
+    "adresse": "2 rue Saint-Sulpice",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-louis2.com",
+    "coordonnees": "48.851585, 2.338123"
+  },
+  {
+    "nom_commercial": "HÔTEL DE LATOUR MAUBOURG",
+    "adresse": "150 rue de grenelle",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotellatourmaubourg.com",
+    "coordonnees": "48.858159, 2.310475"
+  },
+  {
+    "nom_commercial": "HÔTEL CAUMARTIN OPÉRA",
+    "adresse": "27 rue de Caumartin",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.astotel.com/hotel/hotel-caumartin-opera/overview",
+    "coordonnees": "48.87169, 2.328083"
+  },
+  {
+    "nom_commercial": "HÔTEL HAVANE",
+    "adresse": "44 RUE DE TRÉVISE",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelhavane.com",
+    "coordonnees": "48.875748, 2.345613"
+  },
+  {
+    "nom_commercial": "SOFITEL PARIS LA DÉFENSE",
+    "adresse": "34 Cours Michelet",
+    "code_postal": "92060",
+    "commune": "PARIS-LA-DÉFENSE",
+    "classement": "5 étoiles",
+    "site_internet": "www.sofitel.com",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL PARIS CDG TERMINAL",
+    "adresse": "route de l'épinette",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "4 étoiles",
+    "site_internet": "www.novotel.com/fr/hotel-1014-novotel-paris-charles-de-gaulle-airport/index.shtml",
+    "coordonnees": "49.003079, 2.515748"
+  },
+  {
+    "nom_commercial": "HÔTEL PREMIÈRE CLASSE ORLY RUNGIS",
+    "adresse": "18 RUE DU PONT DES HALLES",
+    "code_postal": "94150",
+    "commune": "RUNGIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.premiereclasse.com/fr/hotels/premiere-classe-orly-rungis",
+    "coordonnees": "48.759533, 2.345835"
+  },
+  {
+    "nom_commercial": "HÔTEL RENAISSANCE PARIS ARC DE TRIOMPHE",
+    "adresse": "39 avenue de Wagram",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.renaissancearcdetriomphe.com",
+    "coordonnees": "48.877037, 2.297109"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE MARNE LA VALLÉE TORCY",
+    "adresse": "34 RUE DU GénéRAL DE GAULLE",
+    "code_postal": "77200",
+    "commune": "TORCY",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile-marne-la-vallee-torcy.fr/en",
+    "coordonnees": "48.834226, 2.660477"
+  },
+  {
+    "nom_commercial": "HIPOTEL PARIS MARNE LA VALLEE",
+    "adresse": "3 Place Gaston Deferre",
+    "code_postal": "77186",
+    "commune": "NOISIEL",
+    "classement": "3 étoiles",
+    "site_internet": "www.hipotelhotel.com",
+    "coordonnees": "48.843604, 2.614891"
+  },
+  {
+    "nom_commercial": "ESPACE LÉONARD DE VINCI",
+    "adresse": "AVENUE DES PARCS",
+    "code_postal": "91090",
+    "commune": "LISSES",
+    "classement": "3 étoiles",
+    "site_internet": "www.leonard-de-vinci.com",
+    "coordonnees": "48.602666, 2.421013"
+  },
+  {
+    "nom_commercial": "HÔTEL COSY MOCEAU",
+    "adresse": "21 rue jouffroy d'abbans",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-cosy-monceau-paris.com",
+    "coordonnees": "48.886131, 2.310423"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET RUEIL MALMAISON",
+    "adresse": "147 BOULEVARD NATIONAL",
+    "code_postal": "92500",
+    "commune": "RUEIL-MALMAISON",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-3589-ibis-budget-rueil-malmaison/index.shtml",
+    "coordonnees": "48.890915, 2.178494"
+  },
+  {
+    "nom_commercial": "HÔTEL AUBERGE DE L'ÉTOILE",
+    "adresse": "38 rue de la Porte Saint Martin",
+    "code_postal": "78770",
+    "commune": "THOIRY",
+    "classement": "3 étoiles",
+    "site_internet": "www.aubergedeletoile.com/",
+    "coordonnees": "48.865311, 1.793984"
+  },
+  {
+    "nom_commercial": "HÔTEL DE LA SORBONNE",
+    "adresse": "6 rue victor cousin",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelsorbonne.com",
+    "coordonnees": "48.848111, 2.342513"
+  },
+  {
+    "nom_commercial": "HÔTEL PARIS LOUIS BLANC",
+    "adresse": "232 rue du Faubourg Saint Martin",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-paris-louis-blanc.com/",
+    "coordonnees": "48.881162, 2.365418"
+  },
+  {
+    "nom_commercial": "EUROPE LIÈGE",
+    "adresse": "8 RUE DE MOSCOU",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.87999, 2.3263949999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL LE CHAPLAIN PARIS RIVE GAUCHE",
+    "adresse": "11 bis rue Jules Chaplain",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelchaplain.com",
+    "coordonnees": "48.84271, 2.330333"
+  },
+  {
+    "nom_commercial": "HÔTEL DE LA CHAPELLE",
+    "adresse": "2 route de Chevreuse",
+    "code_postal": "78470",
+    "commune": "MILON-LA-CHAPELLE",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelchapelle.com",
+    "coordonnees": "48.725444, 2.049337"
+  },
+  {
+    "nom_commercial": "HÔTEL BALLADINS CERGY SAINT-CHRISTOPHE",
+    "adresse": "45 AVENUE DES GENOTTES",
+    "code_postal": "95800",
+    "commune": "CERGY",
+    "classement": "2 étoiles",
+    "site_internet": "www.balladins.com",
+    "coordonnees": "49.053028, 2.039038"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE CONFLANS-SAINTE-HONORINE",
+    "adresse": "91 rue de cergy,  route nationale 184",
+    "code_postal": "78700",
+    "commune": "CONFLANS-SAINTE-HONORINE",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile-conflans-sainte-honorine.fr/",
+    "coordonnees": "49.005797, 2.08548"
+  },
+  {
+    "nom_commercial": "HÔTEL DE NEMOURS",
+    "adresse": "8 RUE DE NEMOURS",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "paris-hotelnemours.com/",
+    "coordonnees": "48.865202, 2.372824"
+  },
+  {
+    "nom_commercial": "HÔTEL VILLA GLAMOUR",
+    "adresse": "85 rue de la Pompe",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelvillaglamour.com",
+    "coordonnees": "48.864554, 2.277974"
+  },
+  {
+    "nom_commercial": "HÔTEL MILLÉNNIUM PARIS OPÉRA",
+    "adresse": "12 Boulevard Haussmann",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.millenniumhotels.fr",
+    "coordonnees": "48.872459, 2.3378"
+  },
+  {
+    "nom_commercial": "HÔTEL BANKE",
+    "adresse": "20 rue de Lafayette",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotelbanke.com",
+    "coordonnees": "48.873828, 2.336218"
+  },
+  {
+    "nom_commercial": "INTER HÔTEL MEAUX VILLENOY",
+    "adresse": "27 rue Jean-Pierre Plicque",
+    "code_postal": "77124",
+    "commune": "VILLENOY",
+    "classement": "3 étoiles",
+    "site_internet": "www.inter-hotel-meaux-villenoy.com",
+    "coordonnees": "48.945788, 2.869485"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET SAINT-MAURICE",
+    "adresse": "252 rue du Maréchal Leclerc",
+    "code_postal": "94410",
+    "commune": "SAINT-MAURICE",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2712-ibis-budget-saint-maurice/index.shtml",
+    "coordonnees": "48.816049, 2.458849"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B PARIS EST BONDY",
+    "adresse": "90 avenue Galliéni",
+    "code_postal": "93140",
+    "commune": "BONDY",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.905602, 2.479623"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN AU TROCADERO",
+    "adresse": "3 AVENUE RAYMOND POINCARE",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelautrocadero.com",
+    "coordonnees": "48.863779, 2.286667"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS VILLEPINTE PARC DES EXPOSITIONS",
+    "adresse": "54 avenue des nations",
+    "code_postal": "95971",
+    "commune": "ROISSY CHARLES DE GAULLE",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0976-ibis-villepinte-parc-expos/index.shtml",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL DE LA FÉLICITÉ",
+    "adresse": "43, rue de la Félicité",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelfelicite.com",
+    "coordonnees": "48.887569, 2.311066"
+  },
+  {
+    "nom_commercial": "HÔTEL ODESSA MONTPARNASSE",
+    "adresse": "28 rue d'Odessa",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-odessa.com",
+    "coordonnees": "48.841524, 2.324676"
+  },
+  {
+    "nom_commercial": "HÔTEL ANDRÉ LATIN",
+    "adresse": "50-52 RUE GAY LUSSAC",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelandrelatin.com/",
+    "coordonnees": "48.842738, 2.342676"
+  },
+  {
+    "nom_commercial": "HÔTEL DE NELL",
+    "adresse": "7-9 RUE DU CONSERVATOIRE",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hoteldenell.com",
+    "coordonnees": "48.873305, 2.346815"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE",
+    "adresse": "14 RUE AMPERE",
+    "code_postal": "95500",
+    "commune": "GONESSE",
+    "classement": "3 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.978802, 2.460833"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS AVENUE DE LA RÉPUBLIQUE",
+    "adresse": "14 rue Rampon",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-A013-ibis-paris-avenue-de-la-republique/index.shtml",
+    "coordonnees": "48.866354, 2.3679769999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS STYLES VOLTAIRE RÉPUBLIQUE",
+    "adresse": "39 RUE JEAN PIERRE TIMBAUD",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-7119-ibis-styles-paris-voltaire-republique/location.shtml",
+    "coordonnees": "48.866564, 2.372847"
+  },
+  {
+    "nom_commercial": "TERMINUS VAUGIRARD",
+    "adresse": "403 RUE DE VAUGIRARD",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "terminus-vaugirard.com",
+    "coordonnees": "48.833118, 2.289212"
+  },
+  {
+    "nom_commercial": "HÔTEL DE L'AVEYRON",
+    "adresse": "5 RUE D'AUSTERLITZ",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "www.hotelaveyron.com",
+    "coordonnees": "48.846869, 2.370327"
+  },
+  {
+    "nom_commercial": "HÔTEL EUGÉNIE",
+    "adresse": "31 rue Saint-André des Arts",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.eugenie-paris-hotel.com",
+    "coordonnees": "48.853295, 2.341974"
+  },
+  {
+    "nom_commercial": "HÔTEL DES CARMES",
+    "adresse": "5 rue des Carmes",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldescarmesparis.com",
+    "coordonnees": "48.849189, 2.347702"
+  },
+  {
+    "nom_commercial": "CAMPANILE CRÉTEIL CENTRE",
+    "adresse": "52 AVENUE DU CHEMIN DE MESLY",
+    "code_postal": "94000",
+    "commune": "CRÉTEIL",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-campanile-creteil.fr",
+    "coordonnees": "48.784674, 2.459486"
+  },
+  {
+    "nom_commercial": "HIPOTEL PARIS NATION GARE DE LYON",
+    "adresse": "96 Cours de Vincennes",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hipotel.fr",
+    "coordonnees": "48.846929, 2.408023"
+  },
+  {
+    "nom_commercial": "BEST WESTERN PLUS PARIS VÉLIZY",
+    "adresse": "PLACE DE L'EUROPE",
+    "code_postal": "78140",
+    "commune": "VÉLIZY-VILLACOUBLAY",
+    "classement": "4 étoiles",
+    "site_internet": "www.bestwestern-paris-velizy.com",
+    "coordonnees": "48.779059, 2.205397"
+  },
+  {
+    "nom_commercial": "HÔTEL HELZEAR MONTPARNASSE RIVE GAUCHE",
+    "adresse": "40 RUE LIANCOURT",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.helzear-montparnasse-rive-gauche.com",
+    "coordonnees": "48.83459, 2.325441"
+  },
+  {
+    "nom_commercial": "HÔTEL VILLA DU MAINE",
+    "adresse": "20 rue Ledion",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-paris-villadumaine.com",
+    "coordonnees": "48.827249, 2.315992"
+  },
+  {
+    "nom_commercial": "BEST WESTERN HÔTEL LE MONTPARNASSE",
+    "adresse": "37 boulevard du Montparnasse",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-le-montparnasse.com",
+    "coordonnees": "48.844981, 2.321219"
+  },
+  {
+    "nom_commercial": "COMFORT HÔTEL ORLY DRAVEIL",
+    "adresse": "46 avenue de bellevue",
+    "code_postal": "91210",
+    "commune": "DRAVEIL",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelorlydraveil.com/hotel-orly-sud/hotel-avec-parking-et-navette-aeroport.php",
+    "coordonnees": "48.686827, 2.389978"
+  },
+  {
+    "nom_commercial": "HOLIDAY INN VERSAILLES BOUGIVAL",
+    "adresse": "10 rue Yvan Tourgueneff",
+    "code_postal": "78380",
+    "commune": "BOUGIVAL",
+    "classement": "4 étoiles",
+    "site_internet": "www.holidayinn.com/par-versailles",
+    "coordonnees": "48.867732, 2.145006"
+  },
+  {
+    "nom_commercial": "HÔTEL LES TERRES BLANCHES",
+    "adresse": "28 rue du Tour du Bois",
+    "code_postal": "78400",
+    "commune": "CHATOU",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-terres-blanches.fr/",
+    "coordonnees": "48.906876, 2.128312"
+  },
+  {
+    "nom_commercial": "HÔTEL LE PAVILLON DES GÂTINES",
+    "adresse": "46 ter rue Pierre Curie",
+    "code_postal": "78370",
+    "commune": "PLAISIR",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-pavillon-gatines.com",
+    "coordonnees": "48.802157, 1.9779200000000001"
+  },
+  {
+    "nom_commercial": "HÔTEL LE HOME SAINT-LOUIS",
+    "adresse": "28 rue saint-louis",
+    "code_postal": "78000",
+    "commune": "VERSAILLES",
+    "classement": "2 étoiles",
+    "site_internet": "lehomestlouis.com/",
+    "coordonnees": "48.794708, 2.126658"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS 17 CLICHY-BATIGNOLLES",
+    "adresse": "10 rue Bernard Buffet",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2189-ibis-paris-17-clichy-batignolles-ex-berthier/index.shtml",
+    "coordonnees": "48.891858, 2.316321"
+  },
+  {
+    "nom_commercial": "HÔTEL MARIGNAN PARIS",
+    "adresse": "12 rue de Marignan",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotelmarignan.fr",
+    "coordonnees": "48.868503, 2.306474"
+  },
+  {
+    "nom_commercial": "HÔTEL ABRICOTEL",
+    "adresse": "15 rue Lally Tollendal",
+    "code_postal": "75019",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.abricotel.fr",
+    "coordonnees": "48.883243, 2.373723"
+  },
+  {
+    "nom_commercial": "HÔTEL LE GRILLON DOUDEAUVILLE",
+    "adresse": "85 RUE DOUDEAUVILLE",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.888313, 2.34887"
+  },
+  {
+    "nom_commercial": "HÔTEL LORETTE",
+    "adresse": "36 rue Notre-Dame de Lorette",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.astotel.com/hotel/hotel-lorette-opera/overview",
+    "coordonnees": "48.878863, 2.337127"
+  },
+  {
+    "nom_commercial": "AVALON HÔTEL PARIS",
+    "adresse": "131-133 boulevard de Magenta",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.avalonparis.com",
+    "coordonnees": "48.881112, 2.351476"
+  },
+  {
+    "nom_commercial": "HÔTEL RESEDA",
+    "adresse": "2 avenue du Général De Gaulle",
+    "code_postal": "93170",
+    "commune": "BAGNOLET",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-reseda-paris.com/",
+    "coordonnees": "48.865896, 2.417552"
+  },
+  {
+    "nom_commercial": "NELL HÔTEL & SUITES",
+    "adresse": "60 rue Richer",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.charmandmore.com/fr/nell-hotel-suites-home/",
+    "coordonnees": "48.874099, 2.342556"
+  },
+  {
+    "nom_commercial": "HÔTEL DU LOUVRE",
+    "adresse": "Place André Malraux",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "parishoteldulouvre.hyatt.com/en/hotel/home.html",
+    "coordonnees": "48.863947, 2.334907"
+  },
+  {
+    "nom_commercial": "D'WIN",
+    "adresse": "20 rue du Temple",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.dwinhotel.com",
+    "coordonnees": "48.858689, 2.3535909999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL BOISSIERE",
+    "adresse": "53 rue jean jaures",
+    "code_postal": "92300",
+    "commune": "LEVALLOIS-PERRET",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-boissiere.com",
+    "coordonnees": "48.892064, 2.293224"
+  },
+  {
+    "nom_commercial": "HÔTEL ÉLYSÉE GARE DE LYON",
+    "adresse": "234 RUE DE BERCY",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.elyseegaredelyon.com",
+    "coordonnees": "48.846651, 2.369819"
+  },
+  {
+    "nom_commercial": "HÔTEL DU BRÉSIL",
+    "adresse": "10 Rue le Goff",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "bresil-paris-hotel.com/fr/",
+    "coordonnees": "48.846442, 2.341331"
+  },
+  {
+    "nom_commercial": "HÔTEL WINDSOR HOME PARIS",
+    "adresse": "3 rue Vital",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.windsorhomeparis.com",
+    "coordonnees": "48.860478, 2.280048"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS PLAZA PONT MIRABEAU",
+    "adresse": "10 avenue émile Zola",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.mercure.com/fr/hotel-2955-mercure-paris-plaza-pont-mirabeau/index.shtml",
+    "coordonnees": "48.846089, 2.278845"
+  },
+  {
+    "nom_commercial": "HÔTEL DAVAL",
+    "adresse": "21 rue Daval",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "hoteldaval.com",
+    "coordonnees": "48.854662, 2.371124"
+  },
+  {
+    "nom_commercial": "HÔTEL INNOVA",
+    "adresse": "32 BOULEVARD PASTEUR",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelinnovaparis.com",
+    "coordonnees": "48.842178, 2.312737"
+  },
+  {
+    "nom_commercial": "HÔ MARAIS",
+    "adresse": "38 Boulevard du Temple",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotels-emeraude.com/hotel-ho-marais.html",
+    "coordonnees": "48.865445, 2.3656829999999998"
+  },
+  {
+    "nom_commercial": "PARIS RÉSIDENCE HÔTEL",
+    "adresse": "32 rue de ROCROY",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.parisresidencehotel.com",
+    "coordonnees": "48.881003, 2.351317"
+  },
+  {
+    "nom_commercial": "HÔTEL LA RÉSIDENCE DU ROY",
+    "adresse": "8 rue François 1er",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.residence-du-roy.com",
+    "coordonnees": "48.865733, 2.308924"
+  },
+  {
+    "nom_commercial": "HÔTEL BALLADINS LA VILLETTE",
+    "adresse": "219 rue de Crimée",
+    "code_postal": "75019",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.balladins.com/",
+    "coordonnees": "48.892502, 2.374526"
+  },
+  {
+    "nom_commercial": "HÔTEL LE PARISIS PARIS TOUR EIFFEL",
+    "adresse": "102 Boulevard de Grenelle",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelleparisis.com",
+    "coordonnees": "48.849575, 2.295575"
+  },
+  {
+    "nom_commercial": "HÔTEL EXELMANS",
+    "adresse": "73 rue Boileau",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelexelmans.com",
+    "coordonnees": "48.841399, 2.262634"
+  },
+  {
+    "nom_commercial": "HÔTEL CHAMBIGES ÉLYSÉES",
+    "adresse": "8 RUE CHAMBIGES",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelchambiges.com",
+    "coordonnees": "48.866884999999996, 2.303848"
+  },
+  {
+    "nom_commercial": "AÉROTEL",
+    "adresse": "88 rue du docteur vaillant",
+    "code_postal": "78210",
+    "commune": "SAINT-CYR-L'ÉCOLE",
+    "classement": "3 étoiles",
+    "site_internet": "www.aerotel.fr",
+    "coordonnees": "48.805502, 2.07439"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS OPÉRA LAFAYETE",
+    "adresse": "19 rue buffault",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-7402-ibis-paris-opera-la-fayette/index.shtml",
+    "coordonnees": "48.875979, 2.342055"
+  },
+  {
+    "nom_commercial": "NOVOTEL SURVILLIERS SAINT WITZ",
+    "adresse": "LE POIRIER VERT",
+    "code_postal": "95470",
+    "commune": "SAINT-WITZ",
+    "classement": "4 étoiles",
+    "site_internet": "www.novotel.com/fr/hotel-0459-novotel-survilliers-saint-witz/index.shtml",
+    "coordonnees": "49.089807, 2.560221"
+  },
+  {
+    "nom_commercial": "HÔTEL PULITZER PARIS",
+    "adresse": "23 rue du faubourg montmartre",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelpulitzer.com",
+    "coordonnees": "48.873259, 2.342876"
+  },
+  {
+    "nom_commercial": "ESPACES VOCATION ABBAYE DU GOLF",
+    "adresse": "ferme des hyverneaux",
+    "code_postal": "77150",
+    "commune": "LÉSIGNY",
+    "classement": "3 étoiles",
+    "site_internet": "www.parisgolfhotel.com",
+    "coordonnees": "48.733262, 2.604035"
+  },
+  {
+    "nom_commercial": "BEST WESTERN HÔTEL APOLLONIA",
+    "adresse": "27 rue de la saussaie",
+    "code_postal": "77310",
+    "commune": "SAINT-FARGEAU-PONTHIERRY",
+    "classement": "3 étoiles",
+    "site_internet": "bw-apollonia.com",
+    "coordonnees": "48.533497, 2.535694"
+  },
+  {
+    "nom_commercial": "HÔTEL LA DEMEURE DU PARC",
+    "adresse": "36 rue Paul Seramy",
+    "code_postal": "77300",
+    "commune": "FONTAINEBLEAU",
+    "classement": "4 étoiles",
+    "site_internet": "www.lademeureduparc.fr",
+    "coordonnees": "48.403603, 2.704125"
+  },
+  {
+    "nom_commercial": "HÔTEL D 'ORSAY",
+    "adresse": "2 rue François Leroux",
+    "code_postal": "91400",
+    "commune": "ORSAY",
+    "classement": "2 étoiles",
+    "site_internet": "hotel-orsay.com",
+    "coordonnees": "48.703942, 2.1888"
+  },
+  {
+    "nom_commercial": "IBIS SAVIGNY-SUR-ORGE",
+    "adresse": "9 avenue du garigliano",
+    "code_postal": "91600",
+    "commune": "SAVIGNY-SUR-ORGE",
+    "classement": "3 étoiles",
+    "site_internet": "www.ibishotel.com/fr/hotel-5638-ibis-savigny-sur.../index.shtml",
+    "coordonnees": "48.691915, 2.334807"
+  },
+  {
+    "nom_commercial": "HÔTEL RÉSIDENCE DES DEUX SQUARES",
+    "adresse": "9 rue Lacaille",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.89335, 2.325197"
+  },
+  {
+    "nom_commercial": "HÔTEL LA BOURDONNAIS",
+    "adresse": "111-113 AVENUE DE LA BOURDONNAIS",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotellabourdonnais.fr",
+    "coordonnees": "48.85493, 2.304642"
+  },
+  {
+    "nom_commercial": "HÔTEL L'AMANDIER",
+    "adresse": "14 avenue Pablo Picasso",
+    "code_postal": "92000",
+    "commune": "NANTERRE",
+    "classement": "3 étoiles",
+    "site_internet": "hotel-amandier-nanterre.com",
+    "coordonnees": "48.892485, 2.213237"
+  },
+  {
+    "nom_commercial": "HÔTEL ROYAL MANSART",
+    "adresse": "1 rue mansart",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelroyalmansartparis.fr",
+    "coordonnees": "48.882097, 2.333498"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS GARE MONTPARNASSE",
+    "adresse": "71 Boulevard de vaugirard",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1875-ibis-paris-gare-montparnasse-15eme/index.shtml",
+    "coordonnees": "48.840394, 2.315458"
+  },
+  {
+    "nom_commercial": "HÔTEL ARCADIE MONTPARNASSE",
+    "adresse": "71 avenue du maine",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelarcadie.com",
+    "coordonnees": "48.838811, 2.322561"
+  },
+  {
+    "nom_commercial": "HÔTEL DES MARRONNIERS",
+    "adresse": "21 RUE JACOB",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "hoteldesmarronniers.com",
+    "coordonnees": "48.855187, 2.334686"
+  },
+  {
+    "nom_commercial": "BEST WESTERN EIFFEL AUTEUIL",
+    "adresse": "11 RUE CLAUDE TERRASSE",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.book-your-hotel.com",
+    "coordonnees": "48.839351, 2.263151"
+  },
+  {
+    "nom_commercial": "LE NOUVEL HÔTEL DU THÉÂTRE",
+    "adresse": "16 RUE VANDAMME",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldutheatre-montparnasse.com",
+    "coordonnees": "48.839532, 2.322518"
+  },
+  {
+    "nom_commercial": "HÔTEL DES ARÈNES",
+    "adresse": "51 rue monge",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-des-arenes.com/fr/index.php",
+    "coordonnees": "48.844906, 2.352319"
+  },
+  {
+    "nom_commercial": "HÔTEL LA ROSERAIE",
+    "adresse": "32 avenue Jeanne et Maurice Dolivet",
+    "code_postal": "92260",
+    "commune": "FONTENAY-AUX-ROSES",
+    "classement": "3 étoiles",
+    "site_internet": "www.laroseraie92.com",
+    "coordonnees": "48.795265, 2.291971"
+  },
+  {
+    "nom_commercial": "HÔTEL CERVANTES",
+    "adresse": "19 rue de Berne",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelcervantesparis.com/",
+    "coordonnees": "48.88099, 2.323019"
+  },
+  {
+    "nom_commercial": "HÔTEL HIPPODROME MONTMARTRE",
+    "adresse": "7 rue forest",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "hotel-hippodrome.com",
+    "coordonnees": "48.885242, 2.329235"
+  },
+  {
+    "nom_commercial": "MONHÔTEL LOUNGE & SPA",
+    "adresse": "1 rue d'Argentine",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.monhotel.fr/fr/",
+    "coordonnees": "48.874308, 2.289703"
+  },
+  {
+    "nom_commercial": "VILLA BRUNEL",
+    "adresse": "46 rue Brunel",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.villabrunel.com",
+    "coordonnees": "48.879220000000004, 2.287614"
+  },
+  {
+    "nom_commercial": "IBIS BUDGET NANTERRE LA DEFENSE",
+    "adresse": "38 avenue georges clémenceau",
+    "code_postal": "92000",
+    "commune": "NANTERRE",
+    "classement": "2 étoiles",
+    "site_internet": "ibisbudget.com",
+    "coordonnees": "48.886754, 2.203437"
+  },
+  {
+    "nom_commercial": "HÔTEL-RESTAURANT CAMPANILE PARIS SUD PORTE D' ITALIE",
+    "adresse": "2 Boulevard du Général de Gaulle",
+    "code_postal": "94270",
+    "commune": "LE KREMLIN-BICÊTRE",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.fr",
+    "coordonnees": "48.815795, 2.3597200000000003"
+  },
+  {
+    "nom_commercial": "SHERATON PARIS AIRPORT HOTEL & CONFERENCE CENTRE",
+    "adresse": "Aérogare 2, TREMBLAY-en-FRANCE",
+    "code_postal": "95716",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "4 étoiles",
+    "site_internet": "www.sheraton.com/parisairport",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "COMFORT HOTEL POISSY",
+    "adresse": "6 Rue Gustave Eiffel",
+    "code_postal": "78300",
+    "commune": "POISSY",
+    "classement": "3 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.948386, 2.061484"
+  },
+  {
+    "nom_commercial": "HÔTEL LIBERTY",
+    "adresse": "16 rue de nancy",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "www.libertyhotel.net",
+    "coordonnees": "48.872552999999996, 2.358095"
+  },
+  {
+    "nom_commercial": "GRAND HÔTEL DECHAMPAIGNE",
+    "adresse": "17 rue Jean Lantier",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.grandhoteldechampaigne.com",
+    "coordonnees": "48.858819, 2.34523"
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL SUITES PARIS STADE DE FRANCE",
+    "adresse": "31 RUE JULES RIMET",
+    "code_postal": "93200",
+    "commune": "SAINT-DENIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-3325-novotel-suites-paris-stade-de-france/index.shtml",
+    "coordonnees": "48.926192, 2.344662"
+  },
+  {
+    "nom_commercial": "PAVILLON OPÉRA BOURSE",
+    "adresse": "15 Rue Geoffroy Marie",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.leshotelsdeparis.com",
+    "coordonnees": "48.87391, 2.344553"
+  },
+  {
+    "nom_commercial": "RADISSON BLU HOTEL PARIS CHARLES DE GAULLE AIRPORT",
+    "adresse": "Rue de la Chapelle",
+    "code_postal": "77990",
+    "commune": "LE MESNIL-AMELOT",
+    "classement": "4 étoiles",
+    "site_internet": "www.radissonblu.com/hotel-parisairport",
+    "coordonnees": "49.017907, 2.591636"
+  },
+  {
+    "nom_commercial": "IBIS BUDGET ARGENTEUIL BORDS DE SEINE",
+    "adresse": "118 RUE MICHEL CARRé",
+    "code_postal": "95100",
+    "commune": "ARGENTEUIL",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com",
+    "coordonnees": "48.932252, 2.233247"
+  },
+  {
+    "nom_commercial": "HÔTEL ACADIA OPÉRA",
+    "adresse": "4 rue Geoffroy Marie",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.astotel.com",
+    "coordonnees": "48.873312, 2.343693"
+  },
+  {
+    "nom_commercial": "HÔTEL PARIS VILLETTE",
+    "adresse": "56 rue curial",
+    "code_postal": "75019",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.parisvillette.com",
+    "coordonnees": "48.89305, 2.373077"
+  },
+  {
+    "nom_commercial": "HÔTEL PREMIÈRE CLASSE PARIS-OUEST GENNEVILLIERS BARBANNIERS",
+    "adresse": "ZAC DES BARBANNIERS, 4 AVENUE du Général DE GAULLE",
+    "code_postal": "92230",
+    "commune": "GENNEVILLIERS",
+    "classement": "2 étoiles",
+    "site_internet": "www.premiere-classe-gennevilliers-barbanniers.fr/fr/index.aspx",
+    "coordonnees": "48.933095, 2.303235"
+  },
+  {
+    "nom_commercial": "SELECT HÔTEL",
+    "adresse": "66 avenue du Général Leclerc",
+    "code_postal": "92100",
+    "commune": "BOULOGNE-BILLANCOURT",
+    "classement": "3 étoiles",
+    "site_internet": "www.select-hotel.fr",
+    "coordonnees": "48.831966, 2.237632"
+  },
+  {
+    "nom_commercial": "HÔTEL BAUDIN",
+    "adresse": "113 Avenue Ledru Rollin",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbaudin.com",
+    "coordonnees": "48.853091, 2.377002"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS ARC DE TRIOMPHE ÉTOILE",
+    "adresse": "27 avenue des Ternes",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0372-mercure-paris-arc-de-triomphe-etoile/index.shtml",
+    "coordonnees": "48.878295, 2.294975"
+  },
+  {
+    "nom_commercial": "HÔTEL AIGLON",
+    "adresse": "232 boulevard Raspail",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.esprit-de-france.com/fr/hotel-aiglon-4-etoiles-paris",
+    "coordonnees": "48.839655, 2.330173"
+  },
+  {
+    "nom_commercial": "HÔTEL DAUPHINE SAINT GERMAIN",
+    "adresse": "36 rue dauphine",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.dauphine-st-germain.com",
+    "coordonnees": "48.854429, 2.339014"
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL PARIS BERCY",
+    "adresse": "85 rue de Bercy",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0935-novotel-paris-bercy/index.shtml",
+    "coordonnees": "48.838876, 2.380615"
+  },
+  {
+    "nom_commercial": "HÔTEL RESTAURANT CAMPANILE VILLENEUVE-SAINT-GEORGES",
+    "adresse": "11 RUE LOUIS ARMAND",
+    "code_postal": "94190",
+    "commune": "VILLENEUVE-SAINT-GEORGES",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.fr",
+    "coordonnees": "48.760987, 2.444542"
+  },
+  {
+    "nom_commercial": "SEHO HILTON PARIS ORLY AIRPORT",
+    "adresse": "Orly Sud 267",
+    "code_postal": "94544",
+    "commune": "ORLY AÉROGARE CEDEX",
+    "classement": "4 étoiles",
+    "site_internet": "www.hilton.com",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "NOVOTEL PARIS PORTE ITALIE",
+    "adresse": "22 rue voltaire",
+    "code_postal": "94270",
+    "commune": "LE KREMLIN-BICÊTRE",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-5586-novotel-paris-porte-d-italie/index.shtml",
+    "coordonnees": "48.815312, 2.362728"
+  },
+  {
+    "nom_commercial": "HÔTEL JEAN BART",
+    "adresse": "9 RUE JEAN BART",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-ami.fr",
+    "coordonnees": "48.847627, 2.331094"
+  },
+  {
+    "nom_commercial": "HÔTEL LA COMTESSE",
+    "adresse": "29 Avenue de Tourville",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.comtesse-hotel.com",
+    "coordonnees": "48.853908, 2.307242"
+  },
+  {
+    "nom_commercial": "BUC LOUNGE HÔTEL",
+    "adresse": "12 rue Louis Massotte",
+    "code_postal": "78530",
+    "commune": "BUC",
+    "classement": "2 étoiles",
+    "site_internet": "www.bucloungehotel.com",
+    "coordonnees": "48.772172, 2.124492"
+  },
+  {
+    "nom_commercial": "HÔTEL ABRIAL",
+    "adresse": "176 rue Cardinet",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.abrial.fr",
+    "coordonnees": "48.890555, 2.317566"
+  },
+  {
+    "nom_commercial": "HÔTEL ÉTOILE PARK",
+    "adresse": "10 avenue MAC MAHON",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.etoileparkhotel.com",
+    "coordonnees": "48.876095, 2.294904"
+  },
+  {
+    "nom_commercial": "VILLA MAZARIN",
+    "adresse": "6 rue des archives",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.villamazarin.com",
+    "coordonnees": "48.857351, 2.354246"
+  },
+  {
+    "nom_commercial": "NOVOTEL AULNAY-SOUS-BOIS",
+    "adresse": "65 Rue Michel ange",
+    "code_postal": "93600",
+    "commune": "AULNAY-SOUS-BOIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0387-novotel-aulnay-sous-bois/index.shtml",
+    "coordonnees": "48.952813, 2.485575"
+  },
+  {
+    "nom_commercial": "HÔTEL LE RICHEMONT",
+    "adresse": "43 QUAI DE LA GRANDE îLE",
+    "code_postal": "77100",
+    "commune": "MEAUX",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-lerichemont.com",
+    "coordonnees": "48.956683, 2.877446"
+  },
+  {
+    "nom_commercial": "LA CLÉ D'OR",
+    "adresse": "73 GRANDE RUE",
+    "code_postal": "77630",
+    "commune": "BARBIZON",
+    "classement": "3 étoiles",
+    "site_internet": "www.la-cledor.com",
+    "coordonnees": "48.446023, 2.6026819999999997"
+  },
+  {
+    "nom_commercial": "HÔTEL EUROPARC MARNE LA VALLÉE",
+    "adresse": "106 Boulevard du COURCERIN",
+    "code_postal": "77185",
+    "commune": "LOGNES",
+    "classement": "3 étoiles",
+    "site_internet": "www.europarchotel.com",
+    "coordonnees": "48.823846, 2.618989"
+  },
+  {
+    "nom_commercial": "HOTEL ESCALE",
+    "adresse": "1 rue Ampère",
+    "code_postal": "91380",
+    "commune": "CHILLY-MAZARIN",
+    "classement": "2 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.712359, 2.2981759999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL VICTORIA CHÂTELET",
+    "adresse": "17 Avenue Victoria",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hovicha.com/",
+    "coordonnees": "48.857993, 2.34651"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B HERBLAY",
+    "adresse": "255 boulevard du 8 mai 1945",
+    "code_postal": "95220",
+    "commune": "HERBLAY",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.999115, 2.181755"
+  },
+  {
+    "nom_commercial": "HÔTEL ALCYON",
+    "adresse": "17 rue de Prague",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-alcyon.paris",
+    "coordonnees": "48.849906, 2.375695"
+  },
+  {
+    "nom_commercial": "HÔTEL PRINTEMPS",
+    "adresse": "31 RUE DU COMMERCE",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "",
+    "coordonnees": "48.847538, 2.296444"
+  },
+  {
+    "nom_commercial": "HÔTEL LE CHATEAUBRIAND",
+    "adresse": "418 avenue de la division leclerc",
+    "code_postal": "92290",
+    "commune": "CHÂTENAY-MALABRY",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-chateaubriand.com",
+    "coordonnees": "48.767073, 2.253821"
+  },
+  {
+    "nom_commercial": "HÔTEL BORIS V LEVALLOIS",
+    "adresse": "73 rue Louise Michel",
+    "code_postal": "92300",
+    "commune": "LEVALLOIS-PERRET",
+    "classement": "3 étoiles",
+    "site_internet": "www.borisv-hotel.com",
+    "coordonnees": "48.890222, 2.2905"
+  },
+  {
+    "nom_commercial": "HÔTEL DU BRABANT",
+    "adresse": "18 rue des Petits Hôtels",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldubrabant.fr",
+    "coordonnees": "48.877488, 2.3537150000000002"
+  },
+  {
+    "nom_commercial": "LES JARDINS D’ASNIÈRES",
+    "adresse": "83 Boulevard Voltaire",
+    "code_postal": "92600",
+    "commune": "ASNIÈRES-SUR-SEINE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-jardins-asnieres.com/",
+    "coordonnees": "48.915477, 2.292363"
+  },
+  {
+    "nom_commercial": "AUBERGE DE LA SOURCE",
+    "adresse": "8 place saint Barthélemy",
+    "code_postal": "77750",
+    "commune": "SAINT-OUEN-SUR-MORIN",
+    "classement": "3 étoiles",
+    "site_internet": "www.aubergedelasource.fr",
+    "coordonnees": "48.903313, 3.195815"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET MARNE LA VALLÉE BRY SUR MARNE",
+    "adresse": "1 AVENUE DE L'EUROPE",
+    "code_postal": "94360",
+    "commune": "BRY-SUR-MARNE",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2538-ibis-budget-marne-la-vallee-bry-sur-marne/index.shtml",
+    "coordonnees": "48.83328, 2.532167"
+  },
+  {
+    "nom_commercial": "HÔTEL DU MONT BLANC",
+    "adresse": "28 rue de la Huchette",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "montblancparis.com",
+    "coordonnees": "48.8532, 2.345023"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN PREMIER OPÉRA OPAL",
+    "adresse": "19 rue Tronchet",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.paris-hotel-opal.com",
+    "coordonnees": "48.872225, 2.325844"
+  },
+  {
+    "nom_commercial": "HÔTEL AMARYS",
+    "adresse": "73 Rue De La Louvière",
+    "code_postal": "78120",
+    "commune": "RAMBOUILLET",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-rambouillet.fr",
+    "coordonnees": "48.644612, 1.846279"
+  },
+  {
+    "nom_commercial": "LES CHEVAUX DE MARLY",
+    "adresse": "3-5 place de l'abreuvoir",
+    "code_postal": "78160",
+    "commune": "MARLY-LE-ROI",
+    "classement": "3 étoiles",
+    "site_internet": "www.leschevauxdemarly.fr",
+    "coordonnees": "48.867323999999996, 2.101522"
+  },
+  {
+    "nom_commercial": "EGG HOTEL GOUSSAINVILLE",
+    "adresse": "2 Chemin de la vierge",
+    "code_postal": "95190",
+    "commune": "GOUSSAINVILLE",
+    "classement": "2 étoiles",
+    "site_internet": "www.egghotel.fr/",
+    "coordonnees": "49.02171, 2.464941"
+  },
+  {
+    "nom_commercial": "PREMIÈRE CLASSE ROISSY VILLEPINTE PARC DES EXPOSITIONS",
+    "adresse": "53 AVENUE DES NATIONS",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-parcexpo.com",
+    "coordonnees": "49.002984, 2.51729"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS ORLY AÉROPORT",
+    "adresse": "Allée du commandant Mouchotte",
+    "code_postal": "94390",
+    "commune": "ORLY",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1246-hotel-mercure-paris-orly-aeroport/index.shtml",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL PARIS EST",
+    "adresse": "1 avenue de la république",
+    "code_postal": "93170",
+    "commune": "BAGNOLET",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0380-novotel-paris-est/index.shtml",
+    "coordonnees": "48.863167, 2.415085"
+  },
+  {
+    "nom_commercial": "HÔTEL BOB",
+    "adresse": "30 Rue Pernety",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.bobhotelparis.com",
+    "coordonnees": "48.833464, 2.319047"
+  },
+  {
+    "nom_commercial": "VILLA PANTHÉON",
+    "adresse": "41 Rue des écoles",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.leshotelsdeparis.com",
+    "coordonnees": "48.848902, 2.3470459999999997"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS LA SORBONNE SAINT-GERMAIN DES PRÈS",
+    "adresse": "14 rue de la Sorbonne",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2897-hotel-mercure-paris-la-sorbonne-saint-germain-des-pres/index.shtml",
+    "coordonnees": "48.849319, 2.343175"
+  },
+  {
+    "nom_commercial": "HÔTEL L'ADRESSE",
+    "adresse": "22 rue du Débarcadère",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "ladresse-hotel.com/",
+    "coordonnees": "48.878004, 2.285324"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS MASSY GARE TGV",
+    "adresse": "21 avenue Carnot",
+    "code_postal": "91886",
+    "commune": "MASSY CEDEX",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1176-hotel-mercure-paris-massy-gare-tgv/index.shtml",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET VÉLIZY",
+    "adresse": "1 Rue du Patit Clamart",
+    "code_postal": "78140",
+    "commune": "VÉLIZY-VILLACOUBLAY",
+    "classement": "2 étoiles",
+    "site_internet": "www.etaphotel.com/fr/hotel-5093-ibis-budget-velizy-ex-etap-hotel/index.shtml",
+    "coordonnees": "48.782485, 2.225824"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B MONTLHÉRY",
+    "adresse": "3 allée françois cevert",
+    "code_postal": "91310",
+    "commune": "LINAS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.628337, 2.2587289999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL AU PACIFIC",
+    "adresse": "11 RUE FONDARY",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.au-pacific-hotel.com",
+    "coordonnees": "48.848677, 2.291863"
+  },
+  {
+    "nom_commercial": "HÔTEL MAILLOT",
+    "adresse": "46 rue de Sablonville",
+    "code_postal": "92200",
+    "commune": "NEUILLY-SUR-SEINE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelmaillot.com",
+    "coordonnees": "48.880411, 2.277949"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS MONTY OPÉRA",
+    "adresse": "5 RUE DE MONTYON",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.mercure.com/fr/france/index.shtml",
+    "coordonnees": "48.873028, 2.344534"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS ÉPINAY-SUR-SEINE",
+    "adresse": "1/3 AVENUE DU 18 JUIN 1940",
+    "code_postal": "93800",
+    "commune": "ÉPINAY-SUR-SEINE",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0733-ibis-epinay-sur-seine/index.shtml",
+    "coordonnees": "48.954118, 2.307926"
+  },
+  {
+    "nom_commercial": "HÔTEL À LA GRÂCE DE DIEU",
+    "adresse": "79 rue du Général Leclerc",
+    "code_postal": "77170",
+    "commune": "BRIE-COMTE-ROBERT",
+    "classement": "2 étoiles",
+    "site_internet": "www.gracededieu.com/",
+    "coordonnees": "48.691664, 2.612974"
+  },
+  {
+    "nom_commercial": "HÔTEL DES DEUX ILES",
+    "adresse": "59 rue saint louis en l'ile",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldesdeuxiles.com",
+    "coordonnees": "48.852348, 2.354971"
+  },
+  {
+    "nom_commercial": "HÔTEL TRIANON",
+    "adresse": "44 rue des laitières",
+    "code_postal": "94300",
+    "commune": "VINCENNES",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-trianon-vincennes.fr",
+    "coordonnees": "48.846979, 2.421228"
+  },
+  {
+    "nom_commercial": "HÔTEL DU PRINTEMPS",
+    "adresse": "80 boulevard de Picpus",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-paris-printemps.com",
+    "coordonnees": "48.845795, 2.401719"
+  },
+  {
+    "nom_commercial": "L'EDMOND HÔTEL",
+    "adresse": "22 avenue de villiers",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.edmond-hotel.fr",
+    "coordonnees": "48.882179, 2.313192"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT-DOMINIQUE",
+    "adresse": "62 rue Saint-Dominique",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelstdominique.com",
+    "coordonnees": "48.859875, 2.308784"
+  },
+  {
+    "nom_commercial": "HÔTEL DE SAINT GERMAIN",
+    "adresse": "50 rue du Four",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-de-saint-germain.fr",
+    "coordonnees": "48.852329, 2.330731"
+  },
+  {
+    "nom_commercial": "HÔTEL DES TUILERIES",
+    "adresse": "10 rue saint-hyacinthe",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-des-tuileries.com",
+    "coordonnees": "48.866107, 2.331536"
+  },
+  {
+    "nom_commercial": "HÔTEL DE NICE",
+    "adresse": "42 BIS RUE DE RIVOLI",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldenice.com",
+    "coordonnees": "48.856594, 2.355767"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT-MARC",
+    "adresse": "36 RUE SAINT MARC",
+    "code_postal": "75002",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelsaintmarc.com",
+    "coordonnees": "48.870814, 2.338224"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT CHRISTOPHE",
+    "adresse": "17 rue Lacépède",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.saint-christophe-hotel.com",
+    "coordonnees": "48.843662, 2.3525840000000002"
+  },
+  {
+    "nom_commercial": "QUALYS HÔTEL APOLONIA MOUFFETARD",
+    "adresse": "56 rue Mouffetard",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.comfort-mouffetard.com/",
+    "coordonnees": "48.843222, 2.349447"
+  },
+  {
+    "nom_commercial": "CAMPANILE PARIS BASTILLE",
+    "adresse": "9 RUE DU CHEMIN VERT",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.857542, 2.369981"
+  },
+  {
+    "nom_commercial": "HÔTEL DES TROIS GARES",
+    "adresse": "1 rue Jules César",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.h3gparis.com",
+    "coordonnees": "48.84887, 2.368366"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN STAR CHAMPS ELYSEES",
+    "adresse": "18 RUE DE L'ARC DE TRIOMPHE",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.bwstar.fr",
+    "coordonnees": "48.877154, 2.293621"
+  },
+  {
+    "nom_commercial": "HÔTEL ALEXANDRINE  OPÉRA",
+    "adresse": "10 rue de moscou",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "alexandrineopera.com",
+    "coordonnees": "48.880057, 2.326265"
+  },
+  {
+    "nom_commercial": "HÔTEL REGYN'S MONTMARTRE",
+    "adresse": "18 place des Abbesses",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.paris-hotels-montmartre.com",
+    "coordonnees": "48.884624, 2.338153"
+  },
+  {
+    "nom_commercial": "HÔTEL NOVOTEL PARIS ORLY RUNGIS",
+    "adresse": "1 RUE DU PONT DES HALLES ZONE DU DELTA",
+    "code_postal": "94150",
+    "commune": "RUNGIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1628-novotel-paris-orly-rungis/index.shtml",
+    "coordonnees": "48.755209, 2.349965"
+  },
+  {
+    "nom_commercial": "HÔTEL DE CABOURG",
+    "adresse": "5 rue du Mont-Dore",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldecabourg.fr",
+    "coordonnees": "48.883064, 2.323042"
+  },
+  {
+    "nom_commercial": "VILLA MADAME",
+    "adresse": "44 rue madame",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.villa-madame.com",
+    "coordonnees": "48.848806, 2.331593"
+  },
+  {
+    "nom_commercial": "HÔTEL WARWICK PARIS",
+    "adresse": "5 Rue de Berri",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "warwickparis.com",
+    "coordonnees": "48.872076, 2.3033289999999997"
+  },
+  {
+    "nom_commercial": "HÔTEL FLORIDE ÉTOILE",
+    "adresse": "14 RUE SAINT-DIDIER",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.floride-paris-hotel.com",
+    "coordonnees": "48.866253, 2.287867"
+  },
+  {
+    "nom_commercial": "HÔTEL ALTONA",
+    "adresse": "166 rue du faubourg poissonnière",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelaltona.com",
+    "coordonnees": "48.882477, 2.34977"
+  },
+  {
+    "nom_commercial": "HÔTEL CLARIDGE",
+    "adresse": "37 rue de françois 1er",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelclaridgeparis.com",
+    "coordonnees": "48.868487, 2.303748"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE PARIS LA DEFENSE GRANDE ARCHE",
+    "adresse": "17/20 ESPLANADE CHARLES DE GAULLE",
+    "code_postal": "92000",
+    "commune": "NANTERRE",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1982-hotel-residence-mercure-paris-la-defense-parc/index.shtml",
+    "coordonnees": "48.895642, 2.222387"
+  },
+  {
+    "nom_commercial": "HILTON PARIS LA DÉFENSE",
+    "adresse": "2 place de la Défense - CNIT",
+    "code_postal": "92053",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hilton.com",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "LE SINGULIER",
+    "adresse": "38 RUE SAINT-DIDIER",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.lesingulier.com",
+    "coordonnees": "48.866599, 2.2853149999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMÉLIA",
+    "adresse": "24 boulevard PASTEUR",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelcamelia.fr",
+    "coordonnees": "48.842503, 2.312479"
+  },
+  {
+    "nom_commercial": "HÔTEL GEORGE OPÉRA",
+    "adresse": "46 rue Notre Dame de Lorette",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.astotel.com/hotel/hotel-george-opera/overview",
+    "coordonnees": "48.879525, 2.336327"
+  },
+  {
+    "nom_commercial": "HÔTEL DU LOIRET",
+    "adresse": "8 rue des mauvais garçons",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-du-loiret.fr",
+    "coordonnees": "48.856927999999996, 2.355259"
+  },
+  {
+    "nom_commercial": "HÔTEL MICHELET ODÉON",
+    "adresse": "6 PLACE DE L'ODéON",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelmicheletodeon.com/",
+    "coordonnees": "48.849761, 2.338191"
+  },
+  {
+    "nom_commercial": "HÔTEL EIFFEL TROCADÉRO",
+    "adresse": "35 rue Benjamin Franklin",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hoteleiffeltrocadero.com",
+    "coordonnees": "48.861285, 2.286343"
+  },
+  {
+    "nom_commercial": "CAMPANILE",
+    "adresse": "ZA de Courtaboeuf  10 avenue des Andes",
+    "code_postal": "91940",
+    "commune": "LES ULIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile-les-ulis.fr",
+    "coordonnees": "48.677732, 2.194322"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B GOUSSAINVILLE",
+    "adresse": "17 rue Le Corbusier",
+    "code_postal": "95190",
+    "commune": "GOUSSAINVILLE",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "49.019109, 2.461783"
+  },
+  {
+    "nom_commercial": "HÔTEL MOGADOR",
+    "adresse": "51 rue de la victoire",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelmogador.com",
+    "coordonnees": "48.875155, 2.335536"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET PARIS LA VILLETTE",
+    "adresse": "57 AVENUE JEAN JAURèS",
+    "code_postal": "75019",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-4982-ibis-budget-paris-la-villette-19eme/index.shtml",
+    "coordonnees": "48.884462, 2.376471"
+  },
+  {
+    "nom_commercial": "HÔTEL PRINTANIA PORTE DE VERSAILLES",
+    "adresse": "55 rue olivier de serres",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.paris-hotel-printania.com",
+    "coordonnees": "48.834008, 2.295366"
+  },
+  {
+    "nom_commercial": "HÔTEL VANEAU SAINT-GERMAIN",
+    "adresse": "86 rue Vaneau",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.vaneausaintgermain.com",
+    "coordonnees": "48.848558, 2.320383"
+  },
+  {
+    "nom_commercial": "HÔTEL ACADÉMIE SAINT GERMAIN",
+    "adresse": "32 RUE DES SAINTS PèRES",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.academiehotel.com",
+    "coordonnees": "48.855206, 2.330769"
+  },
+  {
+    "nom_commercial": "HÔTEL ÉTOILE SAINT FERDINAND",
+    "adresse": "36 rue Saint-Ferdinand",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-paris-ferdinand.com",
+    "coordonnees": "48.877742, 2.287311"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS STYLES PARIS BOULOGNE MARCEL SEMBAT",
+    "adresse": "92 boulevard de la République",
+    "code_postal": "92100",
+    "commune": "BOULOGNE-BILLANCOURT",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-A039-ibis-styles-paris-boulogne-marcel-sembat/index.shtml",
+    "coordonnees": "48.833514, 2.244265"
+  },
+  {
+    "nom_commercial": "GARDETTE PARK HÔTEL",
+    "adresse": "1 RUE DU GéNéRAL BLAISE",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelgardettepark.com",
+    "coordonnees": "48.86103, 2.378898"
+  },
+  {
+    "nom_commercial": "HÔTEL DES PAVILLONS",
+    "adresse": "16 rue des Acacias",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldespavillonsparis.com/fr/",
+    "coordonnees": "48.876401, 2.290601"
+  },
+  {
+    "nom_commercial": "HÔTEL LUXEMBOURG PARC",
+    "adresse": "42 RUE DE VAUGIRARD",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelluxparc.com",
+    "coordonnees": "48.849135, 2.334721"
+  },
+  {
+    "nom_commercial": "HÔTEL SECRET DE PARIS",
+    "adresse": "2 RUE DE PARME",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-design-secret-de-paris.com",
+    "coordonnees": "48.881331, 2.328323"
+  },
+  {
+    "nom_commercial": "L'HÔTEL PERGOLÈSE PARIS",
+    "adresse": "3 rue Pergolèse",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.pergolese.com/fr/",
+    "coordonnees": "48.875741, 2.2863379999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL BEAUCHAMPS",
+    "adresse": "24 RUE DE PONTHIEU",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelbeauchamps.com",
+    "coordonnees": "48.870857, 2.30924"
+  },
+  {
+    "nom_commercial": "HÔTEL RÉSIDENCE DES ARTS",
+    "adresse": "14 rue Gît le Coeur",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelresidencedesartsparis.com",
+    "coordonnees": "48.853447, 2.34235"
+  },
+  {
+    "nom_commercial": "KYRIAD NEMOURS EST",
+    "adresse": "route de sens, darvault",
+    "code_postal": "77140",
+    "commune": "NEMOURS",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.com",
+    "coordonnees": "48.259772, 2.721617"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN PLUS PARIS VAL DE BIÈVRE",
+    "adresse": "1 rue de la Libération Boîte Postale 52",
+    "code_postal": "78356",
+    "commune": "JOUY-EN-JOSAS",
+    "classement": "4 étoiles",
+    "site_internet": "www.bw-parisvaldebievre.com",
+    "coordonnees": ""
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT MARCEL",
+    "adresse": "43 Boulevard Saint Marcel",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-saint-marcel-paris.com/fr/",
+    "coordonnees": "48.838154, 2.3568189999999998"
+  },
+  {
+    "nom_commercial": "COMFORT HÔTEL SIXTEEN PARIS MONTROUGE",
+    "adresse": "16 PLACE JEAN JAURES",
+    "code_postal": "92120",
+    "commune": "MONTROUGE",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelsixteen.com",
+    "coordonnees": "48.815976, 2.310774"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN RIVES DE PARIS LA DÉFENSE",
+    "adresse": "85 boulevard saint-denis",
+    "code_postal": "92400",
+    "commune": "COURBEVOIE",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelparisdefense.com",
+    "coordonnees": "48.89769, 2.262617"
+  },
+  {
+    "nom_commercial": "HÔTEL OPÉRA RICHEPANSE",
+    "adresse": "14 RUE DU CHEVALIER DE SAINT-GEORGE",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.richepanse.com",
+    "coordonnees": "48.868693, 2.325211"
+  },
+  {
+    "nom_commercial": "HÔTEL JENNER",
+    "adresse": "10 Rue Jenner",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteljenner.com/",
+    "coordonnees": "48.834444, 2.364009"
+  },
+  {
+    "nom_commercial": "EGG HOTEL SARCELLES",
+    "adresse": "Avenue de la division Leclerc",
+    "code_postal": "95200",
+    "commune": "SARCELLES",
+    "classement": "2 étoiles",
+    "site_internet": "www.egghotel.fr/",
+    "coordonnees": "48.985122, 2.371203"
+  },
+  {
+    "nom_commercial": "HÔTEL MODERN'EST",
+    "adresse": "91 boulevard de strasbourg",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-modernest-paris.com",
+    "coordonnees": "48.875984, 2.357534"
+  },
+  {
+    "nom_commercial": "HÔTEL AUTEUIL TOUR EIFFEL",
+    "adresse": "8-10 rue félicien David",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.auteuiltoureiffel.com",
+    "coordonnees": "48.850551, 2.275277"
+  },
+  {
+    "nom_commercial": "HÔTEL WESTSIDE ARC DE TRIOMPHE",
+    "adresse": "36 rue Pierre Demours",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotelwestside.com",
+    "coordonnees": "48.881258, 2.294738"
+  },
+  {
+    "nom_commercial": "HÔTEL HAUTEVILLE OPÉRA",
+    "adresse": "41 rue d'hauteville",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hautevilleopera.com",
+    "coordonnees": "48.873956, 2.350472"
+  },
+  {
+    "nom_commercial": "EURO HÔTEL ORLY RUNGIS",
+    "adresse": "63 Avenue du Parc Médicis",
+    "code_postal": "94260",
+    "commune": "FRESNES",
+    "classement": "3 étoiles",
+    "site_internet": "www.eurohotel.fr",
+    "coordonnees": "48.754337, 2.335965"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS MARNE LA VALLÉE VAL D'EUROPE",
+    "adresse": "2 PLACE JEAN MONNET",
+    "code_postal": "77144",
+    "commune": "MONTÉVRAIN",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-5646-ibis-marne-la-vallee-val-d-europe/index.shtml",
+    "coordonnees": "48.854481, 2.770913"
+  },
+  {
+    "nom_commercial": "HÔTEL KENZ JUVISY",
+    "adresse": "3 BIS AVENUE DE LA COUR DE FRANCE",
+    "code_postal": "91260",
+    "commune": "JUVISY-SUR-ORGE",
+    "classement": "2 étoiles",
+    "site_internet": "www.kenz.fr",
+    "coordonnees": "48.688186, 2.371258"
+  },
+  {
+    "nom_commercial": "HÔTEL RENAISSANCE PARIS RÉPUBLIQUE",
+    "adresse": "40 rue René Boulanger",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.marriott.fr/hotels/travel/parpr-renaissance-paris-republique-hotel/",
+    "coordonnees": "48.868436, 2.360894"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET PARIS ORLY AÉROPORT",
+    "adresse": "1 avenue de l'union",
+    "code_postal": "94390",
+    "commune": "ORLY",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-6917-ibis-budget-paris-orly-aeroport-opening-april-2016/index.shtml",
+    "coordonnees": "48.731477, 2.369998"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS GARE DU NORD TGV",
+    "adresse": "31/33 rue Saint-Quentin",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-9292-ibis-paris-gare-du-nord-tgv/index.shtml",
+    "coordonnees": "48.879163, 2.355648"
+  },
+  {
+    "nom_commercial": "HÔTEL DE REIMS",
+    "adresse": "26 RUE HECTOR MALOT",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldereims.com",
+    "coordonnees": "48.847126, 2.377583"
+  },
+  {
+    "nom_commercial": "PINK HÔTEL",
+    "adresse": "20 bis rue Dugommier",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.pinkhotel.fr",
+    "coordonnees": "48.839968999999996, 2.391848"
+  },
+  {
+    "nom_commercial": "61 PARIS NATION HÔTEL",
+    "adresse": "61 rue de la Voûte",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.61-hotel.com",
+    "coordonnees": "48.846518, 2.410237"
+  },
+  {
+    "nom_commercial": "HÔTEL DES ARTS CAVAIGNAC",
+    "adresse": "2 RUE GODEFROY CAVAIGNAC",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.paris-hotel-desarts.com/",
+    "coordonnees": "48.854085, 2.381984"
+  },
+  {
+    "nom_commercial": "HÔTEL RÉSIDENCE HENRI IV",
+    "adresse": "50 rue des Bernardins",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.residencehenri4.com",
+    "coordonnees": "48.848167, 2.34908"
+  },
+  {
+    "nom_commercial": "HÔTEL LE QUARTIER BERCY SQUARE",
+    "adresse": "33 Boulevard de Reuilly",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.lequartierhotelbs.com",
+    "coordonnees": "48.839466, 2.392681"
+  },
+  {
+    "nom_commercial": "HÔTEL MÉTROPOL",
+    "adresse": "98 RUE DE MAUBEUGE",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.paris-hotel-metropol.com",
+    "coordonnees": "48.880175, 2.351485"
+  },
+  {
+    "nom_commercial": "HÔTEL KORNER EIFFEL",
+    "adresse": "96 avenue émile ZOLA",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelkorner.com/eiffel",
+    "coordonnees": "48.846579, 2.288572"
+  },
+  {
+    "nom_commercial": "DÉCLIC HÔTEL",
+    "adresse": "17 RUE DUHESME",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.declichotel.com",
+    "coordonnees": "48.890763, 2.338048"
+  },
+  {
+    "nom_commercial": "HÔTEL MIRIFIC",
+    "adresse": "119 Avenue de Clichy",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelmirificparis.com",
+    "coordonnees": "48.889902, 2.321115"
+  },
+  {
+    "nom_commercial": "HÔTEL KYRIAD FRESNES",
+    "adresse": "30/32 AVENUE DE LA DIVISION LECLERC",
+    "code_postal": "94260",
+    "commune": "FRESNES",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.com/fr/hotels/kyriad-fresnes",
+    "coordonnees": "48.759263, 2.322002"
+  },
+  {
+    "nom_commercial": "HÔTEL KEPPLER",
+    "adresse": "10 RUE KEPLER",
+    "code_postal": "75016",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "keppler.fr",
+    "coordonnees": "48.86985, 2.297266"
+  },
+  {
+    "nom_commercial": "HÔTEL CACTUS",
+    "adresse": "47 RUE DES VOLONTAIRES",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-cactus.fr/",
+    "coordonnees": "48.839739, 2.309344"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS LEVALLOIS PERRET",
+    "adresse": "24 RUE TREBOIS",
+    "code_postal": "92300",
+    "commune": "LEVALLOIS-PERRET",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-5479-ibis-paris-levallois-perret/index.shtml",
+    "coordonnees": "48.891307, 2.289802"
+  },
+  {
+    "nom_commercial": "HÔTEL QUORUM",
+    "adresse": "2 boulevard de la République",
+    "code_postal": "92210",
+    "commune": "SAINT-CLOUD",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-quorum-paris.com",
+    "coordonnees": "48.842501, 2.207434"
+  },
+  {
+    "nom_commercial": "HÔTEL PARIS GAMBETTA",
+    "adresse": "12 avenue du père lachaise",
+    "code_postal": "75020",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelparisgambetta.com",
+    "coordonnees": "48.864097, 2.397948"
+  },
+  {
+    "nom_commercial": "HÔTEL KYRIAD PARIS OUEST VILLENEUVE-LA-GARENNE",
+    "adresse": "80 BOULEVARD CHARLES DE GAULLE",
+    "code_postal": "92390",
+    "commune": "VILLENEUVE-LA-GARENNE",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.com/fr/hotels/kyriad-paris-ouest-villeneuve-la-garenne",
+    "coordonnees": "48.94071, 2.324617"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE PARIS OUEST BOULOGNE",
+    "adresse": "5 rue Carnot",
+    "code_postal": "92100",
+    "commune": "BOULOGNE-BILLANCOURT",
+    "classement": "2 étoiles",
+    "site_internet": "www.campanile-paris-ouest-boulogne.fr/",
+    "coordonnees": "48.834621, 2.242371"
+  },
+  {
+    "nom_commercial": "HÔTEL PRINCE ALBERT OPÉRA",
+    "adresse": "89 rue de provence",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelprincealbert.com",
+    "coordonnees": "48.874222, 2.331077"
+  },
+  {
+    "nom_commercial": "HÔTEL MONTEROSA",
+    "adresse": "30 rue la Bruyère",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.astotel.com/hotel/monterosa/overview",
+    "coordonnees": "48.879473, 2.334229"
+  },
+  {
+    "nom_commercial": "GRAND HÔTEL DU BEL AIR",
+    "adresse": "102, boulevard de Picpus",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.grandhotelbelair.com",
+    "coordonnees": "48.84739, 2.399356"
+  },
+  {
+    "nom_commercial": "ELYSÉES HÔTEL",
+    "adresse": "100 rue de la Boétie",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.elyseeshotel.com",
+    "coordonnees": "48.872043, 2.308647"
+  },
+  {
+    "nom_commercial": "AU PETIT CAPORAL",
+    "adresse": "1 rue Eugène Renault",
+    "code_postal": "94700",
+    "commune": "MAISONS-ALFORT",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelpetitcaporal.com",
+    "coordonnees": "48.815207, 2.420045"
+  },
+  {
+    "nom_commercial": "HÔTEL LA CHAMBRE DU MARAIS",
+    "adresse": "85-87 RUE DES ARCHIVES",
+    "code_postal": "75003",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.lachambredumarais.com",
+    "coordonnees": "48.863584, 2.360857"
+  },
+  {
+    "nom_commercial": "HÔTEL MAYFLOWER",
+    "adresse": "3 rue de Chateaubriand",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelmayflowerparis.com",
+    "coordonnees": "48.87314, 2.302396"
+  },
+  {
+    "nom_commercial": "PAVILLON OPÉRA GRANDS BOULEVARDS",
+    "adresse": "11 Rue Geoffroy Marie",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.leshotelsdeparis.com/fr/nos-hotels/fiche/16/pavillon-opera-grands-boulevards.html",
+    "coordonnees": "48.873702, 2.344148"
+  },
+  {
+    "nom_commercial": "HÔTEL FLORIDOR ÉTOILE",
+    "adresse": "35 avenue des Ternes",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-floridor-paris-etoile.com/",
+    "coordonnees": "48.878534, 2.2939249999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL DISNEY'S SEQUOIA LODGE",
+    "adresse": "Avenue Robert Schuman",
+    "code_postal": "77700",
+    "commune": "COUPVRAY",
+    "classement": "3 étoiles",
+    "site_internet": "www.disneylandparis.fr/hotels/disneys-sequoia-lodge/",
+    "coordonnees": "48.871933, 2.797748"
+  },
+  {
+    "nom_commercial": "HÔTEL HELUSSI",
+    "adresse": "22 bis rue de Bellefond",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.helussi.fr",
+    "coordonnees": "48.877901, 2.346959"
+  },
+  {
+    "nom_commercial": "PREMIÈRE CLASSE VERSAILLES SAINT-CYR-L'ÉCOLE",
+    "adresse": "rue du pont de dreux",
+    "code_postal": "78210",
+    "commune": "SAINT-CYR-L'ÉCOLE",
+    "classement": "1 étoile",
+    "site_internet": "www.premiereclasse.fr",
+    "coordonnees": "48.795939, 2.058632"
+  },
+  {
+    "nom_commercial": "HÔTEL GOLDEN TULIP PARIS CDG AIRPORT VILLEPINTE",
+    "adresse": "11 ALLÉE Du VERGER",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "4 étoiles",
+    "site_internet": "www.goldentulipcdgvillepinte.com/?utm_source=google&utm_medium=maps&utm_content=46351&utm_campaign=GoldenTulip",
+    "coordonnees": "48.998291, 2.516675"
+  },
+  {
+    "nom_commercial": "HÔTEL MERCURE SAINT QUENTIN CENTRE",
+    "adresse": "9 PLACE ÉTIENNE FRANCOIS CHOISEUL AVENUE DU CENTRE",
+    "code_postal": "78180",
+    "commune": "MONTIGNY-LE-BRETONNEUX",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1983-hotel-mercure-saint-quentin-en-yvelines-centre/index.shtml",
+    "coordonnees": "48.785797, 2.0455389999999998"
+  },
+  {
+    "nom_commercial": "ANDRÉ GILL",
+    "adresse": "4 rue André Gill",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.882797, 2.340051"
+  },
+  {
+    "nom_commercial": "HÔTEL PONT-ROYAL",
+    "adresse": "5-7 rue Montalembert",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotel-pont-royal.com",
+    "coordonnees": "48.856639, 2.327454"
+  },
+  {
+    "nom_commercial": "HÔTEL LES 3 POUSSINS",
+    "adresse": "15 RUE CLAUZEL",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.les3poussins.com",
+    "coordonnees": "48.879118, 2.338241"
+  },
+  {
+    "nom_commercial": "VILLA ROYALE",
+    "adresse": "2 Rue Duperré",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.leshotelsdeparis.com/fr/nos-hotels/fiche/3/villa-royale.html",
+    "coordonnees": "48.88216, 2.336744"
+  },
+  {
+    "nom_commercial": "HÔTEL ROYAL COLOMBES",
+    "adresse": "8 Avenue de l'Agent Sarre",
+    "code_postal": "92700",
+    "commune": "COLOMBES",
+    "classement": "2 étoiles",
+    "site_internet": "www.royal-colombes.fr/",
+    "coordonnees": "48.92387, 2.260855"
+  },
+  {
+    "nom_commercial": "HÔTEL HELVETIA",
+    "adresse": "28 bis boulevard Diderot",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.helvetia-paris-hotel.com/",
+    "coordonnees": "48.84591, 2.375543"
+  },
+  {
+    "nom_commercial": "HÔTEL BONNE NOUVELLE",
+    "adresse": "17  Rue Beauregard",
+    "code_postal": "75002",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-bonne-nouvelle.com",
+    "coordonnees": "48.86932, 2.349507"
+  },
+  {
+    "nom_commercial": "HÔTEL BRADFORD ÉLYSÉES",
+    "adresse": "10 rue Saint Philippe du Roule",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.astotel.com/hotel/hotel-bradford-elysees/overview",
+    "coordonnees": "48.872886, 2.308162"
+  },
+  {
+    "nom_commercial": "HÔTEL FRANCE EIFFEL",
+    "adresse": "8 RUE SAINT-CHARLES",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.franceeiffel.com",
+    "coordonnees": "48.851557, 2.2896929999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL EXCELSIOR LATIN",
+    "adresse": "20 rue Cujas",
+    "code_postal": "75005",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.excelsior-paris-hotel.com",
+    "coordonnees": "48.84815, 2.341975"
+  },
+  {
+    "nom_commercial": "HÔTEL MASSÉNA",
+    "adresse": "16 RUE TRONCHET",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.paris-hotel-massena.com",
+    "coordonnees": "48.871876, 2.32605"
+  },
+  {
+    "nom_commercial": "HÔTEL PRINCE ALBERT WAGRAM",
+    "adresse": "28 passage cardinet",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelprincealbert.com",
+    "coordonnees": "48.886504, 2.312332"
+  },
+  {
+    "nom_commercial": "HÔTEL ESPACE CHAMPERRET",
+    "adresse": "26 rue louise michel",
+    "code_postal": "92300",
+    "commune": "LEVALLOIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-espace-champerret.com/",
+    "coordonnees": "48.888607, 2.287446"
+  },
+  {
+    "nom_commercial": "HÔTEL MONNIER",
+    "adresse": "14 rue Henry Monnier",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelmonnier.com",
+    "coordonnees": "48.87981, 2.337339"
+  },
+  {
+    "nom_commercial": "HOSTELLERIE DU PRIEURÉ",
+    "adresse": "74 rue Auguste Rey",
+    "code_postal": "95390",
+    "commune": "SAINT-PRIX",
+    "classement": "4 étoiles",
+    "site_internet": "www.hostelduprieure.com",
+    "coordonnees": "49.016052, 2.26589"
+  },
+  {
+    "nom_commercial": "HÔTEL HOR",
+    "adresse": "160 rue La Fayette",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.hotel-hor.com",
+    "coordonnees": "48.879371, 2.357662"
+  },
+  {
+    "nom_commercial": "PLESSIS GRAND HÔTEL",
+    "adresse": "51 avenue Aristide Briand",
+    "code_postal": "92350",
+    "commune": "LE PLESSIS-ROBINSON",
+    "classement": "4 étoiles",
+    "site_internet": "www.grandhotel-plessis92.com",
+    "coordonnees": "48.779506, 2.260896"
+  },
+  {
+    "nom_commercial": "HOTEL DE LA GAÎTÉ - HÔTEL NEW PARNASSE",
+    "adresse": "7 RUE VANDAMME",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "new-parnasse-hotel.com/",
+    "coordonnees": "48.8395, 2.322863"
+  },
+  {
+    "nom_commercial": "HÔTEL DE BELFORT",
+    "adresse": "20 rue de belfort",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hoteldebelfort.com",
+    "coordonnees": "48.856856, 2.3846629999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL LODGE IN",
+    "adresse": "2/16 rue theroigne de mericourt",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "lodgein.travel/",
+    "coordonnees": "48.821235, 2.376766"
+  },
+  {
+    "nom_commercial": "HÔTEL FLOR RIVOLI",
+    "adresse": "13 rue des deux boules",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-flor-rivoli.com",
+    "coordonnees": "48.859178, 2.345177"
+  },
+  {
+    "nom_commercial": "HÔTEL ROYAL ABOUKIR",
+    "adresse": "106 rue Aboukir",
+    "code_postal": "75002",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelroyalaboukirparis.com",
+    "coordonnees": "48.868548, 2.349849"
+  },
+  {
+    "nom_commercial": "PARC EVEN",
+    "adresse": "14 RUE LAFOREST",
+    "code_postal": "92240",
+    "commune": "MALAKOFF",
+    "classement": "2 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.822227, 2.302197"
+  },
+  {
+    "nom_commercial": "HÔTEL POINTE RIVOLI",
+    "adresse": "125 Rue Saint-Antoine",
+    "code_postal": "75004",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-pointerivoli.com/",
+    "coordonnees": "48.855161, 2.360218"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN PARIS CDG AIRPORT",
+    "adresse": "1 allée du Verger",
+    "code_postal": "95700",
+    "commune": "ROISSY-EN-FRANCE",
+    "classement": "4 étoiles",
+    "site_internet": "www.bestwestern.fr/fr/hotel-Roissy-En-France,Best-Western-Paris-CDG-Airport,93714",
+    "coordonnees": "49.005821, 2.521218"
+  },
+  {
+    "nom_commercial": "PAVILLON VILLIERS ÉTOILE",
+    "adresse": "6 Rue Lebouteux",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.leshotelsdeparis.com",
+    "coordonnees": "48.883606, 2.316285"
+  },
+  {
+    "nom_commercial": "HÔTEL PARK HYATT PARIS VENDÔME",
+    "adresse": "5 rue de la Paix",
+    "code_postal": "75002",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "paris.vendome.hyatt.fr",
+    "coordonnees": "48.86881, 2.330583"
+  },
+  {
+    "nom_commercial": "KYRIAD ÉTAMPES",
+    "adresse": "AVENUE DE COQUERIVE",
+    "code_postal": "91150",
+    "commune": "ÉTAMPES",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.fr",
+    "coordonnees": "48.434425, 2.169957"
+  },
+  {
+    "nom_commercial": "HÔTEL KYRIAD VERSAILLES SAINT CYR L'ÉCOLE",
+    "adresse": "1 RUE DU PONT DE DREUX",
+    "code_postal": "78210",
+    "commune": "SAINT-CYR-L'ÉCOLE",
+    "classement": "3 étoiles",
+    "site_internet": "www.kyriad.com/fr/hotels/kyriad-versailles-saint-cyr-lecole",
+    "coordonnees": "48.796134, 2.059352"
+  },
+  {
+    "nom_commercial": "LE CINQ CODET",
+    "adresse": "5 rue Louis Codet",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.le5codet.com/",
+    "coordonnees": "48.854994, 2.308347"
+  },
+  {
+    "nom_commercial": "COQ HÔTEL",
+    "adresse": "15 rue Édouard Manet",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.coqhotelparis.com",
+    "coordonnees": "48.832927, 2.357293"
+  },
+  {
+    "nom_commercial": "HÔTEL LUXIA",
+    "adresse": "8 RUE SEVESTE",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "hotelluxia.com",
+    "coordonnees": "48.883725, 2.34486"
+  },
+  {
+    "nom_commercial": "HÔTEL MERRYL",
+    "adresse": "9 rue Pajol",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.paris-hotel-merryl.com",
+    "coordonnees": "48.88541, 2.360551"
+  },
+  {
+    "nom_commercial": "HÔTEL LE VILLIERS",
+    "adresse": "133 avenue de villiers",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotel-villiers.com",
+    "coordonnees": "48.885287, 2.293367"
+  },
+  {
+    "nom_commercial": "HÔTEL NADAUD",
+    "adresse": "8 rue de la Bidassoa",
+    "code_postal": "75020",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "www.nadaud-hotel.com",
+    "coordonnees": "48.865385, 2.395075"
+  },
+  {
+    "nom_commercial": "SUPER HÔTEL",
+    "adresse": "208 RUE DES PYRéNéES",
+    "code_postal": "75020",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.superhotelparis.fr",
+    "coordonnees": "48.86539, 2.398265"
+  },
+  {
+    "nom_commercial": "ETAP HOTEL ANTONY MASSY",
+    "adresse": "11 rue Marcelin Berthelot",
+    "code_postal": "92160",
+    "commune": "ANTONY",
+    "classement": "2 étoiles",
+    "site_internet": "www.etaphotel.com/fr",
+    "coordonnees": "48.735763, 2.314605"
+  },
+  {
+    "nom_commercial": "HÔTEL NAPOLÉON",
+    "adresse": "38/40 AVENUE DE FRIEDLAND",
+    "code_postal": "75008",
+    "commune": "PARIS",
+    "classement": "5 étoiles",
+    "site_internet": "www.hotelnapoleonparis.com/",
+    "coordonnees": "48.874043, 2.297558"
+  },
+  {
+    "nom_commercial": "HIPOTEL PARIS PÈRE LACHAISE RÉPUBLIQUE",
+    "adresse": "37 rue servan",
+    "code_postal": "75011",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hipotel.fr",
+    "coordonnees": "48.86126, 2.38267"
+  },
+  {
+    "nom_commercial": "HÔTEL JARRY",
+    "adresse": "4 rue Jarry",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "1 étoile",
+    "site_internet": "www.hoteljarry.com",
+    "coordonnees": "48.873979, 2.3562469999999998"
+  },
+  {
+    "nom_commercial": "VILLA SAXE EIFFEL",
+    "adresse": "9 villa de Saxe",
+    "code_postal": "75007",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.villa-saxe-eiffel.com",
+    "coordonnees": "48.849669, 2.309712"
+  },
+  {
+    "nom_commercial": "HÔTEL AVIA SAPHIR MONTPARNASSE",
+    "adresse": "181 Rue de Vaugirard",
+    "code_postal": "75015",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.saphirhotel.fr",
+    "coordonnees": "48.843022, 2.313163"
+  },
+  {
+    "nom_commercial": "HÔTEL LUMEN PARIS LOUVRE",
+    "adresse": "15 rue des Pyramides",
+    "code_postal": "75001",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "hotel-lumenparis.com",
+    "coordonnees": "48.86524, 2.333034"
+  },
+  {
+    "nom_commercial": "HÔTEL VICTOIRE ET GERMAIN",
+    "adresse": "9 rue Grégoire de Tours",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.victoireetgermainhotel.com/",
+    "coordonnees": "48.8533, 2.337938"
+  },
+  {
+    "nom_commercial": "BERKELEY HÔTEL",
+    "adresse": "2 rue d'Odessa",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-berkeley.com/",
+    "coordonnees": "48.842934, 2.324287"
+  },
+  {
+    "nom_commercial": "HÔTEL LES JARDINS D'ALÉSIA PARIS",
+    "adresse": "34 rue d'Alésia",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-max.fr",
+    "coordonnees": "48.827916, 2.329776"
+  },
+  {
+    "nom_commercial": "HÔTEL ASTRID",
+    "adresse": "27 avenue Carnot",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelastridparis.fr",
+    "coordonnees": "48.876796, 2.292068"
+  },
+  {
+    "nom_commercial": "OASIS MONTPARNASSE HÔTEL",
+    "adresse": "81 rue raymond losserand",
+    "code_postal": "75014",
+    "commune": "PARIS",
+    "classement": "2 étoiles",
+    "site_internet": "",
+    "coordonnees": "48.833732, 2.317863"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS ITALIE TOLBIAC",
+    "adresse": "177 RUE DE TOLBIAC",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-0923-ibis-paris-italie-tolbiac-13eme/index.shtml",
+    "coordonnees": "48.825834, 2.352616"
+  },
+  {
+    "nom_commercial": "JACK'S HÔTEL",
+    "adresse": "19 avenue Stephen Pichon",
+    "code_postal": "75013",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.jacks-hotel.com",
+    "coordonnees": "48.832933, 2.359293"
+  },
+  {
+    "nom_commercial": "HÔTEL DE SEINE",
+    "adresse": "52 RUE DE SEINE",
+    "code_postal": "75006",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hoteldeseine.com",
+    "coordonnees": "48.854384, 2.336786"
+  },
+  {
+    "nom_commercial": "HÔTEL MEDIAN PARIS CONGRÈS",
+    "adresse": "6/8 BOULEVARD DE DOUAUMONT",
+    "code_postal": "75017",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.medianhotels.fr/hotel-median-paris-congres",
+    "coordonnees": "48.895208, 2.306023"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS BERCY VILLAGE",
+    "adresse": "19 PLACE DES VINS DE FRANCE",
+    "code_postal": "75012",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-1743-ibis-paris-bercy-village-12eme/index.shtml",
+    "coordonnees": "48.832373, 2.38684"
+  },
+  {
+    "nom_commercial": "HÔTEL SUITE NOVOTEL PARIS LA CHAPELLE",
+    "adresse": "1 impasse Marteau",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-4983-suite-novotel-paris-porte-de-la-chapelle/index.shtml",
+    "coordonnees": "48.90162, 2.359719"
+  },
+  {
+    "nom_commercial": "HÔTEL LE PAVILLON DE L'AÉRO",
+    "adresse": "88 RUE DU DOCTEUR VAILLANT",
+    "code_postal": "78210",
+    "commune": "SAINT CYR L'ECOLE",
+    "classement": "2 étoiles",
+    "site_internet": "www.pavillondelaero.com/",
+    "coordonnees": "48.805502, 2.07439"
+  },
+  {
+    "nom_commercial": "HÔTEL SAINT ALBAN",
+    "adresse": "106 BOULEVARD DE LA MARNE",
+    "code_postal": "94210",
+    "commune": "LA VARENNE SAINT-HILAIRE",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-saint-alban.fr",
+    "coordonnees": "48.794392, 2.51328"
+  },
+  {
+    "nom_commercial": "HÔTEL BEST WESTERN PLUS LE 18 PARIS",
+    "adresse": "51 rue Letort",
+    "code_postal": "75018",
+    "commune": "PARIS",
+    "classement": "4 étoiles",
+    "site_internet": "www.18hotel.paris",
+    "coordonnees": "48.896569, 2.343629"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS STYLES PARIS PIGALLE MONTMARTRE",
+    "adresse": "3 rue Frochot",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-8465-ibis-styles-paris-pigalle-montmartre-opening-april-2012/index.shtml",
+    "coordonnees": "48.88128, 2.337448"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS PARIS PORTE DE BERCY",
+    "adresse": "2 place de l'Europe",
+    "code_postal": "94220",
+    "commune": "CHARENTON-LE-PONT",
+    "classement": "3 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-2041-ibis-paris-porte-de-bercy/index.shtml",
+    "coordonnees": "48.825215, 2.394158"
+  },
+  {
+    "nom_commercial": "HÔTEL AKENA DE CLAYE SOUILLY",
+    "adresse": "2 BIS RUE ERNEST SARON",
+    "code_postal": "77410",
+    "commune": "CLAYE-SOUILLY",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotels-akena.com",
+    "coordonnees": "48.953622, 2.6675709999999997"
+  },
+  {
+    "nom_commercial": "HÔTEL PREMIÈRE CLASSE",
+    "adresse": "RUE DE L'ETANG DE LA LOY",
+    "code_postal": "77400",
+    "commune": "SAINT-THIBAULT-DES-VIGNES",
+    "classement": "1 étoile",
+    "site_internet": "www.premiereclasse.com/fr",
+    "coordonnees": "48.854184, 2.669806"
+  },
+  {
+    "nom_commercial": "HÔTEL B&B PARIS EST BOBIGNY",
+    "adresse": "6 Rue René Goscinny",
+    "code_postal": "93000",
+    "commune": "BOBIGNY",
+    "classement": "2 étoiles",
+    "site_internet": "www.hotelbb.com",
+    "coordonnees": "48.915465, 2.417155"
+  },
+  {
+    "nom_commercial": "HÔTEL IBIS BUDGET PARIS PORTE D'ITALIE OUEST",
+    "adresse": "9-15 RUE ÉLISÉE RECLUS",
+    "code_postal": "94270",
+    "commune": "LE KREMLIN-BICÊTRE",
+    "classement": "2 étoiles",
+    "site_internet": "www.accorhotels.com/fr/hotel-5269-ibis-budget-paris-porte-d-italie-ouest/index.shtml",
+    "coordonnees": "48.815042, 2.3563169999999998"
+  },
+  {
+    "nom_commercial": "HÔTEL CAMPANILE VILLENNES SUR SEINE",
+    "adresse": "235 Route d'Orgeval",
+    "code_postal": "78670",
+    "commune": "VILLENNES-SUR-SEINE",
+    "classement": "3 étoiles",
+    "site_internet": "www.campanile.com/fr/hotels/campanile-villennes-sur-seine-poissy",
+    "coordonnees": "48.932578, 1.990703"
+  },
+  {
+    "nom_commercial": "BEST WESTERN HÔTEL FAUBOURG SAINT MARTIN",
+    "adresse": "6 RUE GUSTAVE GOUBLIER",
+    "code_postal": "75010",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotel-faubourg-saint-martin.com",
+    "coordonnees": "48.870949, 2.355725"
+  },
+  {
+    "nom_commercial": "HÔTEL RONCERAY OPÉRA",
+    "adresse": "10 BOULEVARD MONTMARTRE",
+    "code_postal": "75009",
+    "commune": "PARIS",
+    "classement": "3 étoiles",
+    "site_internet": "www.hotelroncerayopera.fr",
+    "coordonnees": "48.871817, 2.350762"
+  }
+]

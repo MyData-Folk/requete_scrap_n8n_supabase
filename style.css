@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body { 
+    font-family: 'Poppins', sans-serif; 
+}
+
+/* --- UTILITIES & BASE STYLES --- */
+.gradient-bg { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151; /* gray-700 */
+}
+
+input[type="date"], input[type="text"], select {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db; /* gray-300 */
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+input:focus, select:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    border-color: #4f46e5; /* indigo-600 */
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+/* --- BUTTONS --- */
+.btn-primary {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: white;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+}
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.btn-secondary {
+    padding: 0.5rem 1rem;
+    background-color: #e5e7eb; /* gray-200 */
+    color: #1f2937; /* gray-800 */
+    border-radius: 0.5rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.btn-secondary:hover { background-color: #d1d5db; /* gray-300 */ }
+.btn-secondary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* --- SECTIONS & LISTS --- */
+.collapsible-section {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+.collapsible-section.show {
+    display: block;
+    opacity: 1;
+}
+
+.hotel-list {
+    max-height: 250px;
+    overflow-y: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    background-color: #f9fafb;
+}
+
+.hotel-item {
+    padding: 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.hotel-item:last-child { border-bottom: none; }
+.hotel-name { font-weight: 600; color: #111827; }
+.hotel-details { font-size: 0.8rem; color: #6b7280; }
+
+/* --- DASHBOARD & TABLE --- */
+.chart-container { min-height: 350px; }
+#priceTableContainer { overflow-x: auto; }
+.price-table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.875rem; }
+.price-table th, .price-table td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid #e5e7eb; }
+.price-table th { background-color: #f9fafb; font-weight: 600; color: #374151; position: sticky; top: 0; }
+.price-table td { background-color: white; }
+.price-table tbody tr:hover td { background-color: #eff6ff; }
+.price-table td:first-child { font-weight: 600; position: sticky; left: 0; background-color: white; }
+.price-table tbody tr:hover td:first-child { background-color: #eff6ff; }
+
+/* --- NOTIFICATIONS & STATUS --- */
+#toastContainer { position: fixed; bottom: 20px; right: 20px; z-index: 1000; }
+.toast {
+    padding: 1rem 1.5rem;
+    color: white;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+.toast.show { opacity: 1; transform: translateX(0); }
+.toast.success { background-color: #16a34a; } /* green-600 */
+.toast.error { background-color: #dc2626; } /* red-600 */
+
+.status-info { color: #1e40af; background-color: #dbeafe; } /* blue */
+.status-success { color: #15803d; background-color: #dcfce7; } /* green */
+.status-error { color: #b91c1c; background-color: #fee2e2; } /* red */
+.status-info, .status-success, .status-error {
+    font-weight: 500;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+}
+
+/* --- SPINNER --- */
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
